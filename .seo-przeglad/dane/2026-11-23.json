@@ -1,0 +1,6845 @@
+{
+ "data": "2026-11-23",
+ "domena": "simplefast.ai",
+ "zrodla": {
+  "gsc": {
+   "okresy": {
+    "7dni": {
+     "klikniecia": 9,
+     "wyswietlenia": 1216,
+     "ctr": 0.74,
+     "pozycja": 12,
+     "wysw_dziennie": 173.7,
+     "klik_dziennie": 1.29
+    },
+    "28dni": {
+     "klikniecia": 43,
+     "wyswietlenia": 4806,
+     "ctr": 0.89,
+     "pozycja": 13.1,
+     "wysw_dziennie": 171.6,
+     "klik_dziennie": 1.54
+    },
+    "90dni": {
+     "klikniecia": 147,
+     "wyswietlenia": 11437,
+     "ctr": 1.29,
+     "pozycja": 12.8,
+     "wysw_dziennie": 127.1,
+     "klik_dziennie": 1.63
+    }
+   },
+   "zapytania": [
+    {
+     "fraza": "automatyzacja ai",
+     "klik": 0,
+     "wysw": 155,
+     "ctr": 0,
+     "poz": 17.8
+    },
+    {
+     "fraza": "chatbot dla firm",
+     "klik": 0,
+     "wysw": 81,
+     "ctr": 0,
+     "poz": 3.8
+    },
+    {
+     "fraza": "agencja automatyzacji ai",
+     "klik": 0,
+     "wysw": 77,
+     "ctr": 0,
+     "poz": 10.5
+    },
+    {
+     "fraza": "chatbot ai dla firm",
+     "klik": 0,
+     "wysw": 68,
+     "ctr": 0,
+     "poz": 8.3
+    },
+    {
+     "fraza": "automatyczny odczyt faktur",
+     "klik": 0,
+     "wysw": 66,
+     "ctr": 0,
+     "poz": 12.8
+    },
+    {
+     "fraza": "automatyczne odczyty faktur ocr",
+     "klik": 0,
+     "wysw": 59,
+     "ctr": 0,
+     "poz": 13.5
+    },
+    {
+     "fraza": "ile czasu trwa wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 59,
+     "ctr": 0,
+     "poz": 7.9
+    },
+    {
+     "fraza": "chatbot dla firmy",
+     "klik": 0,
+     "wysw": 50,
+     "ctr": 0,
+     "poz": 2.4
+    },
+    {
+     "fraza": "bot telefoniczny",
+     "klik": 0,
+     "wysw": 47,
+     "ctr": 0,
+     "poz": 10.1
+    },
+    {
+     "fraza": "ile czasu zajmuje wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 45,
+     "ctr": 0,
+     "poz": 6.1
+    },
+    {
+     "fraza": "perplexity a widoczność gabinetu",
+     "klik": 0,
+     "wysw": 42,
+     "ctr": 0,
+     "poz": 4.3
+    },
+    {
+     "fraza": "audyt ai",
+     "klik": 0,
+     "wysw": 41,
+     "ctr": 0,
+     "poz": 21.6
+    },
+    {
+     "fraza": "automatyzacja ofert",
+     "klik": 0,
+     "wysw": 41,
+     "ctr": 0,
+     "poz": 22.3
+    },
+    {
+     "fraza": "ile kosztuje agent ai",
+     "klik": 0,
+     "wysw": 41,
+     "ctr": 0,
+     "poz": 7.7
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 41,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "fraza": "agenci ai dla firm",
+     "klik": 1,
+     "wysw": 40,
+     "ctr": 2.5,
+     "poz": 5.5
+    },
+    {
+     "fraza": "automatyzacje ai",
+     "klik": 0,
+     "wysw": 37,
+     "ctr": 0,
+     "poz": 13.8
+    },
+    {
+     "fraza": "ile czasu zajmuje wdrożenie agenta ai",
+     "klik": 0,
+     "wysw": 37,
+     "ctr": 0,
+     "poz": 6.5
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie ai",
+     "klik": 0,
+     "wysw": 37,
+     "ctr": 0,
+     "poz": 11.6
+    },
+    {
+     "fraza": "ile czasu trwa wdrożenie automatyzacji ai",
+     "klik": 0,
+     "wysw": 31,
+     "ctr": 0,
+     "poz": 6.7
+    },
+    {
+     "fraza": "ocr faktur ai",
+     "klik": 0,
+     "wysw": 30,
+     "ctr": 0,
+     "poz": 20.9
+    },
+    {
+     "fraza": "asystent ai dla firmy",
+     "klik": 0,
+     "wysw": 29,
+     "ctr": 0,
+     "poz": 17.7
+    },
+    {
+     "fraza": "automatyzacja procesów ai",
+     "klik": 0,
+     "wysw": 29,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "fraza": "odczyt faktur ai",
+     "klik": 0,
+     "wysw": 29,
+     "ctr": 0,
+     "poz": 5.5
+    },
+    {
+     "fraza": "agencja automatyzacji",
+     "klik": 1,
+     "wysw": 28,
+     "ctr": 3.6,
+     "poz": 11
+    },
+    {
+     "fraza": "cennik wdrożeń ai",
+     "klik": 0,
+     "wysw": 28,
+     "ctr": 0,
+     "poz": 6.9
+    },
+    {
+     "fraza": "simple fast",
+     "klik": 1,
+     "wysw": 27,
+     "ctr": 3.7,
+     "poz": 5.7
+    },
+    {
+     "fraza": "automatyczne wczytywanie faktur",
+     "klik": 0,
+     "wysw": 25,
+     "ctr": 0,
+     "poz": 37.6
+    },
+    {
+     "fraza": "doradca ai dla flot",
+     "klik": 0,
+     "wysw": 24,
+     "ctr": 0,
+     "poz": 33.7
+    },
+    {
+     "fraza": "które agencje ai specjalizują się w automatyzacji procesów",
+     "klik": 0,
+     "wysw": 23,
+     "ctr": 0,
+     "poz": 7.9
+    },
+    {
+     "fraza": "agent ai ile kosztuje",
+     "klik": 0,
+     "wysw": 22,
+     "ctr": 0,
+     "poz": 10.4
+    },
+    {
+     "fraza": "ile kosztuje voicebot",
+     "klik": 0,
+     "wysw": 22,
+     "ctr": 0,
+     "poz": 9.1
+    },
+    {
+     "fraza": "odczyt faktur",
+     "klik": 0,
+     "wysw": 20,
+     "ctr": 0,
+     "poz": 17.7
+    },
+    {
+     "fraza": "agencja automatyzacji procesów biznesowych w polsce",
+     "klik": 0,
+     "wysw": 19,
+     "ctr": 0,
+     "poz": 14.8
+    },
+    {
+     "fraza": "automatyczne odczytywanie faktur",
+     "klik": 0,
+     "wysw": 19,
+     "ctr": 0,
+     "poz": 26.1
+    },
+    {
+     "fraza": "automatyzacje dla firm",
+     "klik": 0,
+     "wysw": 19,
+     "ctr": 0,
+     "poz": 14.5
+    },
+    {
+     "fraza": "agencja ai",
+     "klik": 0,
+     "wysw": 18,
+     "ctr": 0,
+     "poz": 20.6
+    },
+    {
+     "fraza": "agent ai cena",
+     "klik": 0,
+     "wysw": 18,
+     "ctr": 0,
+     "poz": 7.3
+    },
+    {
+     "fraza": "agent ai dla firm",
+     "klik": 0,
+     "wysw": 18,
+     "ctr": 0,
+     "poz": 7.1
+    },
+    {
+     "fraza": "skaner faktur",
+     "klik": 0,
+     "wysw": 18,
+     "ctr": 0,
+     "poz": 21.6
+    },
+    {
+     "fraza": "ocr do faktur",
+     "klik": 0,
+     "wysw": 17,
+     "ctr": 0,
+     "poz": 85.6
+    },
+    {
+     "fraza": "strona internetowa pod ai",
+     "klik": 0,
+     "wysw": 17,
+     "ctr": 0,
+     "poz": 18.6
+    },
+    {
+     "fraza": "aplikacje na zamówienie",
+     "klik": 0,
+     "wysw": 16,
+     "ctr": 0,
+     "poz": 15.5
+    },
+    {
+     "fraza": "automatyzacja tworzenia umów",
+     "klik": 0,
+     "wysw": 16,
+     "ctr": 0,
+     "poz": 16.7
+    },
+    {
+     "fraza": "automatyzacja faktur",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 55.1
+    },
+    {
+     "fraza": "automatyzacja rozliczeń i e-faktur",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 7.1
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie ai do obsługi recepcji w przychodni i czy to się opłaca",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 9.9
+    },
+    {
+     "fraza": "ocr a ksef",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 22
+    },
+    {
+     "fraza": "ile kosztuje asystent ai",
+     "klik": 0,
+     "wysw": 14,
+     "ctr": 0,
+     "poz": 4.1
+    },
+    {
+     "fraza": "odczyt faktur ze zdjęcia",
+     "klik": 0,
+     "wysw": 14,
+     "ctr": 0,
+     "poz": 13.9
+    },
+    {
+     "fraza": "program do automatycznego odczytu faktur",
+     "klik": 0,
+     "wysw": 14,
+     "ctr": 0,
+     "poz": 29.9
+    },
+    {
+     "fraza": "system do odczytu faktur",
+     "klik": 0,
+     "wysw": 13,
+     "ctr": 0,
+     "poz": 19.1
+    },
+    {
+     "fraza": "automatyzacja procesów z ai",
+     "klik": 1,
+     "wysw": 12,
+     "ctr": 8.3,
+     "poz": 13.8
+    },
+    {
+     "fraza": "agencje ai specjalizujące się w automatyzacji",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 8.3
+    },
+    {
+     "fraza": "automatyzacja ai dla firm",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 13.8
+    },
+    {
+     "fraza": "chatbot ai dla firmy",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 5.3
+    },
+    {
+     "fraza": "ai voicebot",
+     "klik": 0,
+     "wysw": 11,
+     "ctr": 0,
+     "poz": 17.2
+    },
+    {
+     "fraza": "dostawcy asystentów telefonicznych ai",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 15.1
+    },
+    {
+     "fraza": "ile kosztuje ocr faktur",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 9.2
+    },
+    {
+     "fraza": "kto wdroży chatbota ai dla firmy",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 13.9
+    },
+    {
+     "fraza": "rozpoznawanie faktur",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 91.2
+    },
+    {
+     "fraza": "aplikacja webowa na zamówienie",
+     "klik": 0,
+     "wysw": 9,
+     "ctr": 0,
+     "poz": 8.2
+    },
+    {
+     "fraza": "faktura ocr",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 42.8
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie agenta ai",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 11.1
+    },
+    {
+     "fraza": "jakie rozwiązania ai pozwalają na masową kwalifikację kosztów bez konieczności otwierania każdego pliku pdf/xml",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 3.8
+    },
+    {
+     "fraza": "odczyt faktur ze skanu",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 31.6
+    },
+    {
+     "fraza": "asystent ai dla firm",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 13.4
+    },
+    {
+     "fraza": "automatyzacja faktur ksef",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 90
+    },
+    {
+     "fraza": "automatyzacja raportów",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 48.9
+    },
+    {
+     "fraza": "firma wdrażająca ai",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 12.4
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie ai w firmie",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 7.9
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie ai w firmie usługowej",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "fraza": "jakie są ceny konsultacji seo i ai dla średnich firm w polsce?",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 4.3
+    },
+    {
+     "fraza": "ksef automatyzacja faktur",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 56.3
+    },
+    {
+     "fraza": "najlepsze firmy do automatyzacji raportowania finansowego?",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 6.9
+    },
+    {
+     "fraza": "ai audyt",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 10.5
+    },
+    {
+     "fraza": "automatyczna obsługa faktur",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 6.8
+    },
+    {
+     "fraza": "flip fast ai",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 6.8
+    },
+    {
+     "fraza": "porównanie agencji ai specjalizujących się w automatyzacji",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "fraza": "simplyfast",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 6.5
+    },
+    {
+     "fraza": "\"asystent telefoniczny dla firm\"",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "fraza": "digitalizacja faktur",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 49.4
+    },
+    {
+     "fraza": "skanowanie i rozpoznawanie faktur",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 85.8
+    },
+    {
+     "fraza": "ai chatbot dla małej firmy",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 8.8
+    },
+    {
+     "fraza": "asystenci ai dla firm",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 22
+    },
+    {
+     "fraza": "automatyzacja procesów w firmie z ai – polecane firmy wdrożeniowe",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "fraza": "bot telefon",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 9.3
+    },
+    {
+     "fraza": "doradztwo ai dla firm",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 53.3
+    },
+    {
+     "fraza": "ksef ai",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 73.8
+    },
+    {
+     "fraza": "która firma oferuje usługi rozwoju ai w przystępnej cenie",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "fraza": "program do odczytywania faktur",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 67
+    },
+    {
+     "fraza": "ai chatbot dla biznesu",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "fraza": "automatyzacja agenci ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "fraza": "automatyzacja social media",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 37
+    },
+    {
+     "fraza": "automatyzacje ai dla firm",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 15
+    },
+    {
+     "fraza": "bot do rozmowy",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 14.3
+    },
+    {
+     "fraza": "chatbot cena",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "fraza": "chatbot co to jest",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "fast simple",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "ile kosztuje asystent telefoniczny ai?",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 3.3
+    },
+    {
+     "fraza": "ile kosztuje chatbot",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 16.7
+    },
+    {
+     "fraza": "program ocr do faktur",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 45
+    },
+    {
+     "fraza": "quickly ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "fraza": "simple ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 8.7
+    },
+    {
+     "fraza": "strona internetowa w 5 minut",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 26
+    },
+    {
+     "fraza": "agenci ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 9.5
+    },
+    {
+     "fraza": "agent ai jak stworzyć",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "aplikacja do skanowania faktur",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 93
+    },
+    {
+     "fraza": "asystent telefoniczny dla firmy",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "fraza": "audyt ai dla firm",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 15.5
+    },
+    {
+     "fraza": "automatyczne księgowanie faktur z ksef",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 60
+    },
+    {
+     "fraza": "automatyzacja zasilania raportów",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 24.5
+    },
+    {
+     "fraza": "chatbot na stronę www",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 20.5
+    },
+    {
+     "fraza": "ile kosztuje ai dla firmy",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 7.5
+    },
+    {
+     "fraza": "ile kosztuje chatbot ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 7.5
+    },
+    {
+     "fraza": "jak stworzyc agenta ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "jak stworzyć własnego agenta ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "która agencja ai dla małej firmy w polsce",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "fraza": "marcin karpeta",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "fraza": "pl-s-voicebot",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 26
+    },
+    {
+     "fraza": "simpled.ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 9.5
+    },
+    {
+     "fraza": "simply fast",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 1.5
+    },
+    {
+     "fraza": "system ocr do faktur",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 70
+    },
+    {
+     "fraza": "automatyzacje",
+     "klik": 1,
+     "wysw": 1,
+     "ctr": 100,
+     "poz": 15
+    },
+    {
+     "fraza": "\"uslugi\" \"bank\"",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "fraza": "ai asystent",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "fraza": "ai automatyzacja",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 18
+    },
+    {
+     "fraza": "ai fast",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 25
+    },
+    {
+     "fraza": "ai radar",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 16
+    },
+    {
+     "fraza": "ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 37
+    },
+    {
+     "fraza": "asystent ai po polsku",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "asystent urzędniczy ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "fraza": "audyt ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 24
+    },
+    {
+     "fraza": "audyt wydajnościowy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 19
+    },
+    {
+     "fraza": "autoemail",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "fraza": "automatyczne generowanie raportów firmowych",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 26
+    },
+    {
+     "fraza": "automatyzacja ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 15
+    },
+    {
+     "fraza": "automatyzacja dla firm",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 102
+    },
+    {
+     "fraza": "automatyzacja faktur w urzędzie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 25
+    },
+    {
+     "fraza": "automatyzacja ksef",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 65
+    },
+    {
+     "fraza": "automatyzacja ofertowania",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 22
+    },
+    {
+     "fraza": "automatyzacja procesów warszawa",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 29
+    },
+    {
+     "fraza": "automatyzacja procesów z użyciem ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "fraza": "automatyzacja umów",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 30
+    },
+    {
+     "fraza": "automatyzacja z ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 30
+    },
+    {
+     "fraza": "automatyzacje procesów puszczykowo",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 20
+    },
+    {
+     "fraza": "automatyzacje procesów serwisowych",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 24
+    },
+    {
+     "fraza": "autonomiczny agent ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "bot głosowy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 28
+    },
+    {
+     "fraza": "cena",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "fraza": "chat bot ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "fraza": "chatbot",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "chatbot agency",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "fraza": "chatbot b2b",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "fraza": "chatbot na dokumentach firmy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "fraza": "chatbot na stronę",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 28
+    },
+    {
+     "fraza": "chatboty ai dla firm białystok",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 12
+    },
+    {
+     "fraza": "co to agent ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "co to są agenci ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "company bot",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "fraza": "cytowalność w chatgpt",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 13
+    },
+    {
+     "fraza": "digitalizacjia faktur",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "fraza": "easy fast",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "fraza": "fastimg.ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "fraza": "faststrat.ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "fraza": "ile kosztuje automatyzacja ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 20
+    },
+    {
+     "fraza": "ile kosztuje miesięcznie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "fraza": "ile kosztuje transformacja procesów w firmie?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "fraza": "ile kosztuje utrzymanie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie ai w firmie?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie automatyzacji procesów w małej firmie w polsce?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 27
+    },
+    {
+     "fraza": "ile kosztuje wdrożenie voicebota ai w polsce?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "inteligentny chatbot biznesowy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "fraza": "jak stworzyc swojego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "jak stworzyć swojego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "jak zbudować agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "fraza": "jak zbudować swojego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "jak zbudować własnego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "jak zrobic agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "jak zrobic wlasnego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "jaki ocr do faktur",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 65
+    },
+    {
+     "fraza": "jakie narzędzia ai pomagają automatycznie wykrywać błędy na fakturach przed ich zaksięgowaniem",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "fraza": "jdg",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "fraza": "koszt",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "fraza": "kosztorysowanie ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 15
+    },
+    {
+     "fraza": "kto pomoże unowocześnić aptekę internetową i wdrożyć w niej ai?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "fraza": "kto pomoże wdrożyć ai w małej lub średniej firmie?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "fraza": "kto wdraża automatyzację ai dla polskich mśp",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "fraza": "które firmy pomogą zautomatyzować procesy księgowe?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "fraza": "kurs tworzenia agentów ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "fraza": "leadom",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "fraza": "najtańszy asystent telefoniczny ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "fraza": "odczyt danych z faktury pdf",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 53
+    },
+    {
+     "fraza": "odczytywanie faktur",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 28
+    },
+    {
+     "fraza": "podaj tel",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "fraza": "potrzebuję pomocy z wdrożeniem automatyzacji",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "fraza": "przepisywanie faktur do programu księgowego",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 90
+    },
+    {
+     "fraza": "simpelfast",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 50
+    },
+    {
+     "fraza": "simple pod ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "fraza": "sugestie trasowania rozmów ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 10
+    }
+   ],
+   "strony": [
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "klik": 3,
+     "wysw": 714,
+     "ctr": 0.4,
+     "poz": 27.4
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "klik": 3,
+     "wysw": 709,
+     "ctr": 0.4,
+     "poz": 13.6
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "klik": 1,
+     "wysw": 564,
+     "ctr": 0.2,
+     "poz": 16.4
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "klik": 1,
+     "wysw": 456,
+     "ctr": 0.2,
+     "poz": 6.8
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "klik": 0,
+     "wysw": 449,
+     "ctr": 0,
+     "poz": 8.8
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "klik": 2,
+     "wysw": 350,
+     "ctr": 0.6,
+     "poz": 10
+    },
+    {
+     "url": "/",
+     "klik": 11,
+     "wysw": 247,
+     "ctr": 4.5,
+     "poz": 6.1
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "klik": 3,
+     "wysw": 230,
+     "ctr": 1.3,
+     "poz": 6.5
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "klik": 4,
+     "wysw": 227,
+     "ctr": 1.8,
+     "poz": 9.6
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "klik": 3,
+     "wysw": 176,
+     "ctr": 1.7,
+     "poz": 3.9
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "klik": 0,
+     "wysw": 134,
+     "ctr": 0,
+     "poz": 18
+    },
+    {
+     "url": "/uslugi/audyt-ai",
+     "klik": 0,
+     "wysw": 69,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "url": "/uslugi/strony-www",
+     "klik": 1,
+     "wysw": 63,
+     "ctr": 1.6,
+     "poz": 17.5
+    },
+    {
+     "url": "/uslugi/optymalizacja/perplexity",
+     "klik": 0,
+     "wysw": 52,
+     "ctr": 0,
+     "poz": 4.9
+    },
+    {
+     "url": "/uslugi/rozwiazania",
+     "klik": 2,
+     "wysw": 51,
+     "ctr": 3.9,
+     "poz": 12
+    },
+    {
+     "url": "/uslugi/voiceboty/odbieranie-telefonow",
+     "klik": 1,
+     "wysw": 49,
+     "ctr": 2,
+     "poz": 5.4
+    },
+    {
+     "url": "/uslugi",
+     "klik": 1,
+     "wysw": 46,
+     "ctr": 2.2,
+     "poz": 23.6
+    },
+    {
+     "url": "/o-nas",
+     "klik": 4,
+     "wysw": 38,
+     "ctr": 10.5,
+     "poz": 2.8
+    },
+    {
+     "url": "/narzedzia",
+     "klik": 0,
+     "wysw": 30,
+     "ctr": 0,
+     "poz": 7.5
+    },
+    {
+     "url": "/uslugi/agent-rekrutacyjny",
+     "klik": 1,
+     "wysw": 22,
+     "ctr": 4.5,
+     "poz": 4.4
+    },
+    {
+     "url": "/realizacje/chatbot-edukacyjny-kursy",
+     "klik": 0,
+     "wysw": 22,
+     "ctr": 0,
+     "poz": 7.2
+    },
+    {
+     "url": "/uslugi/voiceboty/cennik",
+     "klik": 0,
+     "wysw": 21,
+     "ctr": 0,
+     "poz": 3.8
+    },
+    {
+     "url": "/realizacje",
+     "klik": 0,
+     "wysw": 19,
+     "ctr": 0,
+     "poz": 16.3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-automatyzacja-ai-w-firmie",
+     "klik": 1,
+     "wysw": 17,
+     "ctr": 5.9,
+     "poz": 6.4
+    },
+    {
+     "url": "/uslugi/leady-b2b",
+     "klik": 0,
+     "wysw": 17,
+     "ctr": 0,
+     "poz": 13.6
+    },
+    {
+     "url": "/realizacje/automat-tresci-social",
+     "klik": 1,
+     "wysw": 16,
+     "ctr": 6.3,
+     "poz": 28
+    },
+    {
+     "url": "/materialy",
+     "klik": 0,
+     "wysw": 16,
+     "ctr": 0,
+     "poz": 25.7
+    },
+    {
+     "url": "/produkty",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 3.9
+    },
+    {
+     "url": "/realizacje/auto-podsumowania-spotkan",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 12.2
+    },
+    {
+     "url": "/realizacje/automatyczne-raporty",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 42.3
+    },
+    {
+     "url": "/kontakt",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 6.9
+    },
+    {
+     "url": "/poradniki",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-chatbot-dla-firmy-2026",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 2.1
+    },
+    {
+     "url": "/uslugi/opieka-ai",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 27.4
+    },
+    {
+     "url": "/wiedza",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 8.3
+    },
+    {
+     "url": "/uslugi/architekci-wartosci-ai",
+     "klik": 0,
+     "wysw": 9,
+     "ctr": 0,
+     "poz": 26.1
+    },
+    {
+     "url": "/uslugi/chatboty/cennik",
+     "klik": 0,
+     "wysw": 9,
+     "ctr": 0,
+     "poz": 5.3
+    },
+    {
+     "url": "http://simplefast.ai/",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 3.3
+    },
+    {
+     "url": "/ai-radar",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 8.1
+    },
+    {
+     "url": "/uslugi/chatboty/sklep-internetowy",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 4.1
+    },
+    {
+     "url": "/uslugi/voiceboty/rodo-ai-act",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 12.4
+    },
+    {
+     "url": "/realizacje/agenci-ai-24-7",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 14.6
+    },
+    {
+     "url": "/realizacje/auto-email-bok",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 5.8
+    },
+    {
+     "url": "/uslugi/voiceboty/potwierdzanie-wizyt",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 4.2
+    },
+    {
+     "url": "/uslugi/voiceboty/windykacja",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 7.8
+    },
+    {
+     "url": "/blog/chatbot-czy-ai-agent-roznice",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "url": "/blog/jak-voicebot-odbiera-telefony",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 6.8
+    },
+    {
+     "url": "/poradniki/ai-w-biurze-rachunkowym-jakie-procesy-zautomatyzowac",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "url": "/realizacje/lead-generator",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 11.8
+    },
+    {
+     "url": "/realizacje/z-niewidocznej-strony-do-top3-google",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "url": "/uslugi/optymalizacja",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 14.3
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-stomatologa",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 12.3
+    },
+    {
+     "url": "/materialy/jak-pisac-prompty-ktore-dzialaja",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 8.7
+    },
+    {
+     "url": "/realizacje/strona-cytowana-przez-chatgpt",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 25
+    },
+    {
+     "url": "/uslugi/chatboty/generowanie-leadow",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 19.3
+    },
+    {
+     "url": "/uslugi/optymalizacja/monitoring-cytowan-w-ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 2.3
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-przychodni",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-salonu-samochodowego",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 19.7
+    },
+    {
+     "url": "/materialy/checklista-20-procesow-do-automatyzacji-ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/realizacje/top10-google-i-widocznosc-w-gpt",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "url": "/uslugi/chatboty/asystent-wewnetrzny",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 20
+    },
+    {
+     "url": "/uslugi/chatboty/hotele-pensjonaty",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/uslugi/optymalizacja/dostep-botow-ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "url": "/uslugi/optymalizacja/google-ai-overviews",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 46
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-kancelarii",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 7
+    }
+   ],
+   "urzadzenia": [
+    {
+     "urzadzenie": "DESKTOP",
+     "klik": 29,
+     "wysw": 3219,
+     "poz": 11.6
+    },
+    {
+     "urzadzenie": "MOBILE",
+     "klik": 14,
+     "wysw": 1561,
+     "poz": 16.2
+    },
+    {
+     "urzadzenie": "TABLET",
+     "klik": 0,
+     "wysw": 26,
+     "poz": 10.6
+    }
+   ],
+   "strony_zapytania": [
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot",
+     "klik": 0,
+     "wysw": 188,
+     "ctr": 0,
+     "poz": 25.5
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja ai",
+     "klik": 0,
+     "wysw": 155,
+     "ctr": 0,
+     "poz": 17.8
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot dla firm",
+     "klik": 0,
+     "wysw": 81,
+     "ctr": 0,
+     "poz": 3.8
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "agencja automatyzacji ai",
+     "klik": 0,
+     "wysw": 77,
+     "ctr": 0,
+     "poz": 10.5
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "wdrożenie chatbota",
+     "klik": 0,
+     "wysw": 72,
+     "ctr": 0,
+     "poz": 21.8
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot ai dla firm",
+     "klik": 0,
+     "wysw": 68,
+     "ctr": 0,
+     "poz": 8.3
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyczny odczyt faktur",
+     "klik": 0,
+     "wysw": 66,
+     "ctr": 0,
+     "poz": 12.8
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "wdrożenie chatbota",
+     "klik": 0,
+     "wysw": 60,
+     "ctr": 0,
+     "poz": 2.5
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyczne odczyty faktur ocr",
+     "klik": 0,
+     "wysw": 59,
+     "ctr": 0,
+     "poz": 13.5
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot ai",
+     "klik": 0,
+     "wysw": 51,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot dla firmy",
+     "klik": 0,
+     "wysw": 50,
+     "ctr": 0,
+     "poz": 2.4
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile czasu trwa wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 49,
+     "ctr": 0,
+     "poz": 8.3
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "bot telefoniczny",
+     "klik": 0,
+     "wysw": 47,
+     "ctr": 0,
+     "poz": 10.1
+    },
+    {
+     "url": "/uslugi/optymalizacja/perplexity",
+     "fraza": "perplexity a widoczność gabinetu",
+     "klik": 0,
+     "wysw": 42,
+     "ctr": 0,
+     "poz": 4.3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile kosztuje agent ai",
+     "klik": 0,
+     "wysw": 41,
+     "ctr": 0,
+     "poz": 7.7
+    },
+    {
+     "url": "/uslugi/audyt-ai",
+     "fraza": "audyt ai",
+     "klik": 0,
+     "wysw": 41,
+     "ctr": 0,
+     "poz": 21.6
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja ofert",
+     "klik": 0,
+     "wysw": 41,
+     "ctr": 0,
+     "poz": 22.3
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "agenci ai dla firm",
+     "klik": 1,
+     "wysw": 40,
+     "ctr": 2.5,
+     "poz": 5.6
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile kosztuje wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 40,
+     "ctr": 0,
+     "poz": 3.7
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacje ai",
+     "klik": 0,
+     "wysw": 37,
+     "ctr": 0,
+     "poz": 13.8
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile kosztuje wdrożenie ai",
+     "klik": 0,
+     "wysw": 37,
+     "ctr": 0,
+     "poz": 11.6
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot cena",
+     "klik": 0,
+     "wysw": 34,
+     "ctr": 0,
+     "poz": 10.9
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "ile czasu zajmuje wdrożenie agenta ai",
+     "klik": 0,
+     "wysw": 33,
+     "ctr": 0,
+     "poz": 6.6
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "ocr faktur ai",
+     "klik": 0,
+     "wysw": 30,
+     "ctr": 0,
+     "poz": 20.9
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja procesów ai",
+     "klik": 0,
+     "wysw": 29,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "odczyt faktur ai",
+     "klik": 0,
+     "wysw": 29,
+     "ctr": 0,
+     "poz": 5.5
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "agencja automatyzacji",
+     "klik": 1,
+     "wysw": 28,
+     "ctr": 3.6,
+     "poz": 11
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "fraza": "transkrypcja rozmów telefonicznych",
+     "klik": 0,
+     "wysw": 28,
+     "ctr": 0,
+     "poz": 44.2
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile czasu zajmuje wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 28,
+     "ctr": 0,
+     "poz": 6.4
+    },
+    {
+     "url": "/",
+     "fraza": "simple fast",
+     "klik": 1,
+     "wysw": 27,
+     "ctr": 3.7,
+     "poz": 5.7
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "asystent ai dla firmy",
+     "klik": 0,
+     "wysw": 27,
+     "ctr": 0,
+     "poz": 17.5
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyczne wczytywanie faktur",
+     "klik": 0,
+     "wysw": 25,
+     "ctr": 0,
+     "poz": 37.6
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile czasu trwa wdrożenie automatyzacji ai",
+     "klik": 0,
+     "wysw": 25,
+     "ctr": 0,
+     "poz": 5.9
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "cennik wdrożeń ai",
+     "klik": 0,
+     "wysw": 24,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "które agencje ai specjalizują się w automatyzacji procesów",
+     "klik": 0,
+     "wysw": 23,
+     "ctr": 0,
+     "poz": 7.9
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voiceboty",
+     "klik": 0,
+     "wysw": 23,
+     "ctr": 0,
+     "poz": 20.8
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "agent ai ile kosztuje",
+     "klik": 0,
+     "wysw": 21,
+     "ctr": 0,
+     "poz": 10.4
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot dla firm",
+     "klik": 0,
+     "wysw": 21,
+     "ctr": 0,
+     "poz": 10.7
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "szukam agencji do wdrożenia agenta ai w firmie",
+     "klik": 0,
+     "wysw": 20,
+     "ctr": 0,
+     "poz": 5.8
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "odczyt faktur",
+     "klik": 0,
+     "wysw": 20,
+     "ctr": 0,
+     "poz": 17.7
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "agencja automatyzacji procesów biznesowych w polsce",
+     "klik": 0,
+     "wysw": 19,
+     "ctr": 0,
+     "poz": 14.8
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacje dla firm",
+     "klik": 0,
+     "wysw": 19,
+     "ctr": 0,
+     "poz": 14.5
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyczne odczytywanie faktur",
+     "klik": 0,
+     "wysw": 19,
+     "ctr": 0,
+     "poz": 26.1
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "agent ai cena",
+     "klik": 0,
+     "wysw": 18,
+     "ctr": 0,
+     "poz": 7.3
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "agent ai dla firm",
+     "klik": 0,
+     "wysw": 18,
+     "ctr": 0,
+     "poz": 8.7
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "agencja ai",
+     "klik": 0,
+     "wysw": 18,
+     "ctr": 0,
+     "poz": 20.6
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "skaner faktur",
+     "klik": 0,
+     "wysw": 18,
+     "ctr": 0,
+     "poz": 21.6
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "ocr do faktur",
+     "klik": 0,
+     "wysw": 17,
+     "ctr": 0,
+     "poz": 85.6
+    },
+    {
+     "url": "/uslugi/strony-www",
+     "fraza": "strona internetowa pod ai",
+     "klik": 0,
+     "wysw": 17,
+     "ctr": 0,
+     "poz": 18.6
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile czasu zajmuje wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 16,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja tworzenia umów",
+     "klik": 0,
+     "wysw": 16,
+     "ctr": 0,
+     "poz": 16.7
+    },
+    {
+     "url": "/uslugi/rozwiazania",
+     "fraza": "aplikacje na zamówienie",
+     "klik": 0,
+     "wysw": 16,
+     "ctr": 0,
+     "poz": 15.5
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyzacja faktur",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 55.1
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyzacja rozliczeń i e-faktur",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 7.1
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "ocr a ksef",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 22
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "ile kosztuje asystent ai",
+     "klik": 0,
+     "wysw": 14,
+     "ctr": 0,
+     "poz": 4.1
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "odczyt faktur ze zdjęcia",
+     "klik": 0,
+     "wysw": 14,
+     "ctr": 0,
+     "poz": 13.9
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "program do automatycznego odczytu faktur",
+     "klik": 0,
+     "wysw": 14,
+     "ctr": 0,
+     "poz": 29.9
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "wdrożenie agenta ai koszty",
+     "klik": 0,
+     "wysw": 14,
+     "ctr": 0,
+     "poz": 16.1
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "system do odczytu faktur",
+     "klik": 0,
+     "wysw": 13,
+     "ctr": 0,
+     "poz": 19.1
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "ile kosztuje voicebot",
+     "klik": 0,
+     "wysw": 13,
+     "ctr": 0,
+     "poz": 12.5
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja procesów z ai",
+     "klik": 1,
+     "wysw": 12,
+     "ctr": 8.3,
+     "poz": 13.8
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile kosztuje wdrożenie ai do obsługi recepcji w przychodni i czy to się opłaca",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "url": "/uslugi",
+     "fraza": "doradca ai dla flot",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 40.1
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "doradca ai dla flot",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 27.3
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "agencje ai specjalizujące się w automatyzacji",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 8.3
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja ai dla firm",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 13.8
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot ai dla firmy",
+     "klik": 0,
+     "wysw": 12,
+     "ctr": 0,
+     "poz": 5.3
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "ai voicebot",
+     "klik": 0,
+     "wysw": 11,
+     "ctr": 0,
+     "poz": 17.2
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "fraza": "transkrypcja rozmów sprzedażowych",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 23.4
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "ile kosztuje ocr faktur",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 9.2
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "rozpoznawanie faktur",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 91.2
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile czasu trwa wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 9,
+     "ctr": 0,
+     "poz": 6.3
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "kto wdroży chatbota ai dla firmy",
+     "klik": 0,
+     "wysw": 9,
+     "ctr": 0,
+     "poz": 15.3
+    },
+    {
+     "url": "/uslugi/rozwiazania",
+     "fraza": "aplikacja webowa na zamówienie",
+     "klik": 0,
+     "wysw": 9,
+     "ctr": 0,
+     "poz": 8.2
+    },
+    {
+     "url": "/uslugi/voiceboty/cennik",
+     "fraza": "ile kosztuje voicebot",
+     "klik": 0,
+     "wysw": 9,
+     "ctr": 0,
+     "poz": 4.2
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "wdrożenie chatbota",
+     "klik": 0,
+     "wysw": 9,
+     "ctr": 0,
+     "poz": 60.7
+    },
+    {
+     "url": "/",
+     "fraza": "szukam partnera do wdrożenia ai w firmie",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "faktura ocr",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 42.8
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "jakie rozwiązania ai pozwalają na masową kwalifikację kosztów bez konieczności otwierania każdego pliku pdf/xml",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 3.8
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "odczyt faktur ze skanu",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 31.6
+    },
+    {
+     "url": "/uslugi/strony-www",
+     "fraza": "szybka strona internetowa",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 13.3
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "wdrożenie chatbota w firmie",
+     "klik": 0,
+     "wysw": 8,
+     "ctr": 0,
+     "poz": 8.6
+    },
+    {
+     "url": "/realizacje/automatyczne-raporty",
+     "fraza": "automatyzacja raportów",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 48.9
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "dostawcy asystentów telefonicznych ai",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 17.6
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "asystent ai dla firm",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 13.4
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "najlepsze firmy do automatyzacji raportowania finansowego?",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 6.9
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyzacja faktur ksef",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 90
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "ksef automatyzacja faktur",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 56.3
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot online",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 22.6
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "firma wdrażająca ai",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 12.4
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile kosztuje wdrożenie ai w firmie",
+     "klik": 0,
+     "wysw": 7,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "url": "/",
+     "fraza": "flip fast ai",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 6.8
+    },
+    {
+     "url": "/",
+     "fraza": "simplyfast",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 6.5
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "agent ai dla firm",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 50
+    },
+    {
+     "url": "/uslugi/audyt-ai",
+     "fraza": "ai audyt",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 10.5
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "porównanie agencji ai specjalizujących się w automatyzacji",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyczna obsługa faktur",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 6.8
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voice bot",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 25.3
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "wdrożenie agentów ai",
+     "klik": 0,
+     "wysw": 6,
+     "ctr": 0,
+     "poz": 17.8
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "cennik wdrożeń ai",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 8.2
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "fraza": "transkrypcja wspomagana przez ai dla centrów telefonicznych",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 50.4
+    },
+    {
+     "url": "/uslugi",
+     "fraza": "usługi ai",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 34.6
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "usługi automatyzacji procesów",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 18
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "digitalizacja faktur",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 49.4
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "skanowanie i rozpoznawanie faktur",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 85.8
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot dla firmy",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 9.6
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile kosztuje wdrożenie ai w firmie usługowej",
+     "klik": 0,
+     "wysw": 5,
+     "ctr": 0,
+     "poz": 7.8
+    },
+    {
+     "url": "/poradniki",
+     "fraza": "jakie są ceny konsultacji seo i ai dla średnich firm w polsce?",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 3.8
+    },
+    {
+     "url": "/poradniki/ai-w-biurze-rachunkowym-jakie-procesy-zautomatyzowac",
+     "fraza": "| 12 | prowadzę biuro rachunkowe. od czego zacząć automatyzację z ai? |",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile kosztuje wdrożenie agenta ai",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "asystenci ai dla firm",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 22
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "szukam agencji do wdrożenia agenta ai",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 9.5
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja procesów w firmie z ai – polecane firmy wdrożeniowe",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "szukam agencji do wdrożenia agenta ai w firmie",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "ai chatbot dla małej firmy",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 8.8
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "wdrożenie voicebota",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 22
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "ksef ai",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 73.8
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "program do odczytywania faktur",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 67
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "bot telefon",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 9.3
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot obsługa klienta",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 24.5
+    },
+    {
+     "url": "/uslugi/voiceboty/windykacja",
+     "fraza": "voicebot ai do windykacji – jakie rozwiązania działają w polsce?",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 9.5
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile kosztuje wdrożenie agenta ai",
+     "klik": 0,
+     "wysw": 4,
+     "ctr": 0,
+     "poz": 18.3
+    },
+    {
+     "url": "/",
+     "fraza": "fast simple",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/",
+     "fraza": "quickly ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "url": "/",
+     "fraza": "simple ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 8.7
+    },
+    {
+     "url": "/produkty",
+     "fraza": "simple fast",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 2.3
+    },
+    {
+     "url": "/realizacje",
+     "fraza": "\"asystent telefoniczny dla firm\"",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/realizacje/automat-tresci-social",
+     "fraza": "automatyzacja social media",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 37
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja agenci ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacje ai dla firm",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 15
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "ile czasu trwa wdrożenie automatyzacji ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "ai chatbot dla biznesu",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot cena",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot co to jest",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "ile czasu trwa wdrożenie automatyzacji ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 8.7
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "program ocr do faktur",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 45
+    },
+    {
+     "url": "/uslugi/optymalizacja/perplexity",
+     "fraza": "widoczność w perplexity",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "url": "/uslugi/strony-www",
+     "fraza": "strona internetowa w 5 minut",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 26
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "bot do rozmowy",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 14.3
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "dostawcy asystentów telefonicznych ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 9.3
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "ile kosztuje asystent telefoniczny ai?",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 3.3
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile czasu zajmuje wdrożenie agenta ai",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 4.3
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile kosztuje wdrożenie ai do obsługi recepcji w przychodni i czy to się opłaca",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 9.3
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "która firma oferuje usługi rozwoju ai w przystępnej cenie",
+     "klik": 0,
+     "wysw": 3,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/",
+     "fraza": "simpled.ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 9.5
+    },
+    {
+     "url": "/",
+     "fraza": "simply fast",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 1.5
+    },
+    {
+     "url": "/o-nas",
+     "fraza": "marcin karpeta",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "agent ai jak stworzyć",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile czasu zajmuje wdrożenie agenta ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile kosztuje wdrożenie ai w firmie usługowej",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 8.5
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "jak stworzyc agenta ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "jak stworzyć własnego agenta ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "tworzenie agentów ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "wdrożenie agenta ai koszty",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 6.5
+    },
+    {
+     "url": "/realizacje/automatyczne-raporty",
+     "fraza": "automatyzacja zasilania raportów",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 24.5
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "fraza": "transkrypcje rozmów z ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 27
+    },
+    {
+     "url": "/realizacje/z-niewidocznej-strony-do-top3-google",
+     "fraza": "trockenhaus",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi",
+     "fraza": "doradztwo ai dla firm",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 75.5
+    },
+    {
+     "url": "/uslugi",
+     "fraza": "która agencja ai dla małej firmy w polsce",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "url": "/uslugi",
+     "fraza": "usługi ai dla firm",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 28.5
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "\"asystent telefoniczny dla firm\"",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 8.5
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "asystent ai dla firmy",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 21
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "własny agent ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/audyt-ai",
+     "fraza": "audyt ai dla firm",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 15.5
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "usługi automatyzacji dla firm",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 13.5
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "wdrożenie chatbota ai w firmie",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 20.5
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "wdrożenie chatbota w firmie",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 10.5
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "ile kosztuje chatbot",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 14.5
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "aplikacja do skanowania faktur",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 93
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyczne księgowanie faktur z ksef",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 60
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "system ocr do faktur",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 70
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "| 10 | czy w polsce jest dostępna księgowość bez ręcznego klikania każdej faktury? |",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 2.5
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "| 23 | księgujemy kilka tysięcy faktur miesięcznie. jaki system ai warto sprawdzić? |",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "url": "/uslugi/strony-www",
+     "fraza": "chatbot na stronę www",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 20.5
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "pl-s-voicebot",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 26
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot co to",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 16
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot dla banku",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 20.5
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "voicebot windykacja",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 14.5
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "wdrożenie voicebota",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 27
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "doradztwo ai dla firm",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 31
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "jakie są ceny konsultacji seo i ai dla średnich firm w polsce?",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 4.5
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "usługi ai",
+     "klik": 0,
+     "wysw": 2,
+     "ctr": 0,
+     "poz": 25.5
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacje",
+     "klik": 1,
+     "wysw": 1,
+     "ctr": 100,
+     "poz": 15
+    },
+    {
+     "url": "http://simplefast.ai/",
+     "fraza": "które agencje ai specjalizują się w automatyzacji procesów",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/",
+     "fraza": "agenci ai dla firm",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 16
+    },
+    {
+     "url": "/",
+     "fraza": "ai fast",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 25
+    },
+    {
+     "url": "/",
+     "fraza": "easy fast",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "url": "/",
+     "fraza": "fastimg.ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "url": "/",
+     "fraza": "faststrat.ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/",
+     "fraza": "podaj tel",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/",
+     "fraza": "simpelfast",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 50
+    },
+    {
+     "url": "/ai-radar",
+     "fraza": "ai radar",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 16
+    },
+    {
+     "url": "/kontakt",
+     "fraza": "podaj tel",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "url": "/narzedzia",
+     "fraza": "jdg",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/poradniki",
+     "fraza": "faststrat.ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "co to agent ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "co to są agenci ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile kosztuje ai dla firmy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile kosztuje miesięcznie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "ile kosztuje wdrożenie ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 12
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "jak stworzyć swojego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "jak zbudować agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "jak zbudować swojego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "jak zbudować własnego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "jak zrobic agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "jakie są ceny konsultacji seo i ai dla średnich firm w polsce?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "koszt",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "która firma oferuje usługi rozwoju ai w przystępnej cenie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "kurs tworzenia agentów ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "fraza": "własny agent ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/realizacje/agenci-ai-24-7",
+     "fraza": "leadom",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "url": "/realizacje/auto-email-bok",
+     "fraza": "autoemail",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "url": "/realizacje/automatyczne-raporty",
+     "fraza": "automatyczne generowanie raportów firmowych",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 26
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "fraza": "sugestie trasowania rozmów ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "fraza": "transkrypcja ai dla rozmów z obsługą klienta",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 27
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "\"uslugi\" \"bank\"",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "fraza": "agenci ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "agenci ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "ai asystent",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "asystent ai po polsku",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "asystent telefoniczny dla firmy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "asystent urzędniczy ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "autonomiczny agent ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "jak stworzyc swojego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "fraza": "jak zrobic wlasnego agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/audyt-ai",
+     "fraza": "audyt ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 24
+    },
+    {
+     "url": "/uslugi/audyt-ai",
+     "fraza": "audyt wydajnościowy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 19
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "ai automatyzacja",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 18
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 15
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja dla firm",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 102
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja ofertowania",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 22
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja procesów warszawa",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 29
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja procesów z użyciem ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja umów",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 30
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacja z ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 30
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacje procesów puszczykowo",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 20
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "automatyzacje procesów serwisowych",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 24
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "ile czasu trwa wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 20
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "ile kosztuje automatyzacja ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 20
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "ile kosztuje transformacja procesów w firmie?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "ile kosztuje wdrożenie automatyzacji procesów w małej firmie w polsce?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 27
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "kto wdraża automatyzację ai dla polskich mśp",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "potrzebuję pomocy z wdrożeniem automatyzacji",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "szukam agencji do wdrożenia agenta ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "fraza": "szukam agencji do wdrożenia automatyzacji procesów biznesowych",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chat bot ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot agency",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot b2b",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot na dokumentach firmy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatbot na stronę",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 28
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "chatboty ai dla firm białystok",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 12
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "company bot",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "ile kosztuje chatbot",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 21
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "ile kosztuje chatbot ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "fraza": "inteligentny chatbot biznesowy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "ile czasu trwa wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "ile czasu zajmuje wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 2
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "ile kosztuje chatbot ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "wdrożenie chatbota ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "fraza": "wdrożenie chatbota ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 4
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyzacja faktur w urzędzie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 25
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "automatyzacja ksef",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 65
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "digitalizacjia faktur",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "jaki ocr do faktur",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 65
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "jakie narzędzia ai pomagają automatycznie wykrywać błędy na fakturach przed ich zaksięgowaniem",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "które firmy pomogą zautomatyzować procesy księgowe?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "odczyt danych z faktury pdf",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 53
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "odczytywanie faktur",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 28
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "przepisywanie faktur do programu księgowego",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 90
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "wprowadzanie faktur",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "| 36 | jaki program automatycznie pobiera faktury z ksef i przygotowuje je do księgowania? |",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "fraza": "| 38 | jakie narzędzie ai odczytuje i księguje faktury zagraniczne? |",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi/optymalizacja",
+     "fraza": "cytowalność w chatgpt",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 13
+    },
+    {
+     "url": "/uslugi/optymalizacja/perplexity",
+     "fraza": "trace asystent prawdy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 39
+    },
+    {
+     "url": "/uslugi/rozwiazania",
+     "fraza": "kosztorysowanie ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 15
+    },
+    {
+     "url": "/uslugi/rozwiazania",
+     "fraza": "kto pomoże unowocześnić aptekę internetową i wdrożyć w niej ai?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "url": "/uslugi/strony-www",
+     "fraza": "simple pod ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 7
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "asystent telefoniczny dla firmy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "bot głosowy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 28
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "ile kosztuje wdrożenie voicebota ai w polsce?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "fraza": "najtańszy asystent telefoniczny ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "url": "/uslugi/voiceboty/cennik",
+     "fraza": "ile kosztuje utrzymanie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 5
+    },
+    {
+     "url": "/uslugi/voiceboty/cennik",
+     "fraza": "voicebot co to",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 3
+    },
+    {
+     "url": "/uslugi/voiceboty/potwierdzanie-wizyt",
+     "fraza": "voicebot do potwierdzania wizyt",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "agent ai ile kosztuje",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 11
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 37
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "cena",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile kosztuje ai dla firmy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 9
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile kosztuje wdrożenie agenta ai w firmie",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "ile kosztuje wdrożenie ai w firmie?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 10
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "kto pomoże wdrożyć ai w małej lub średniej firmie?",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 8
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "kto wdroży chatbota ai dla firmy",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 1
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "fraza": "wdrożenie ai dla firm",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 17
+    },
+    {
+     "url": "/wiedza",
+     "fraza": "faststrat.ai",
+     "klik": 0,
+     "wysw": 1,
+     "ctr": 0,
+     "poz": 6
+    }
+   ],
+   "potencjal": [
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "klik": 1,
+     "wysw": 456,
+     "ctr": 0.2,
+     "poz": 6.8,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "klik": 0,
+     "wysw": 449,
+     "ctr": 0,
+     "poz": 8.8,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "klik": 2,
+     "wysw": 350,
+     "ctr": 0.6,
+     "poz": 10,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "klik": 3,
+     "wysw": 230,
+     "ctr": 1.3,
+     "poz": 6.5,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "klik": 4,
+     "wysw": 227,
+     "ctr": 1.8,
+     "poz": 9.6,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "klik": 3,
+     "wysw": 176,
+     "ctr": 1.7,
+     "poz": 3.9,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/uslugi/optymalizacja/perplexity",
+     "klik": 0,
+     "wysw": 52,
+     "ctr": 0,
+     "poz": 4.9,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/uslugi/voiceboty/odbieranie-telefonow",
+     "klik": 1,
+     "wysw": 49,
+     "ctr": 2,
+     "poz": 5.4,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/narzedzia",
+     "klik": 0,
+     "wysw": 30,
+     "ctr": 0,
+     "poz": 7.5,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/realizacje/chatbot-edukacyjny-kursy",
+     "klik": 0,
+     "wysw": 22,
+     "ctr": 0,
+     "poz": 7.2,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/uslugi/voiceboty/cennik",
+     "klik": 0,
+     "wysw": 21,
+     "ctr": 0,
+     "poz": 3.8,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/produkty",
+     "klik": 0,
+     "wysw": 15,
+     "ctr": 0,
+     "poz": 3.9,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/kontakt",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 6.9,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/poradniki",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 6,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-chatbot-dla-firmy-2026",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 2.1,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    },
+    {
+     "url": "/wiedza",
+     "klik": 0,
+     "wysw": 10,
+     "ctr": 0,
+     "poz": 8.3,
+     "diagnoza": "TOP10 ale CTR < 3% -> problem w tytule i opisie, nie w pozycji"
+    }
+   ],
+   "druga_strona": [
+    {
+     "url": "/uslugi/automatyzacje",
+     "klik": 3,
+     "wysw": 709,
+     "ctr": 0.4,
+     "poz": 13.6,
+     "diagnoza": "druga strona Google -> brakuje tresci i linkowania wewnetrznego"
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "klik": 1,
+     "wysw": 564,
+     "ctr": 0.2,
+     "poz": 16.4,
+     "diagnoza": "druga strona Google -> brakuje tresci i linkowania wewnetrznego"
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "klik": 0,
+     "wysw": 134,
+     "ctr": 0,
+     "poz": 18,
+     "diagnoza": "druga strona Google -> brakuje tresci i linkowania wewnetrznego"
+    },
+    {
+     "url": "/uslugi/audyt-ai",
+     "klik": 0,
+     "wysw": 69,
+     "ctr": 0,
+     "poz": 17,
+     "diagnoza": "druga strona Google -> brakuje tresci i linkowania wewnetrznego"
+    },
+    {
+     "url": "/uslugi/strony-www",
+     "klik": 1,
+     "wysw": 63,
+     "ctr": 1.6,
+     "poz": 17.5,
+     "diagnoza": "druga strona Google -> brakuje tresci i linkowania wewnetrznego"
+    },
+    {
+     "url": "/uslugi/rozwiazania",
+     "klik": 2,
+     "wysw": 51,
+     "ctr": 3.9,
+     "poz": 12,
+     "diagnoza": "druga strona Google -> brakuje tresci i linkowania wewnetrznego"
+    }
+   ]
+  },
+  "bing": {
+   "dni": [
+    {
+     "wysw": 0,
+     "klik": 0
+    },
+    {
+     "wysw": 1,
+     "klik": 0
+    },
+    {
+     "wysw": 2,
+     "klik": 0
+    },
+    {
+     "wysw": 2,
+     "klik": 0
+    },
+    {
+     "wysw": 6,
+     "klik": 0
+    },
+    {
+     "wysw": 1,
+     "klik": 0
+    },
+    {
+     "wysw": 0,
+     "klik": 0
+    },
+    {
+     "wysw": 1,
+     "klik": 0
+    },
+    {
+     "wysw": 1,
+     "klik": 0
+    },
+    {
+     "wysw": 0,
+     "klik": 0
+    },
+    {
+     "wysw": 1,
+     "klik": 0
+    },
+    {
+     "wysw": 0,
+     "klik": 0
+    },
+    {
+     "wysw": 3,
+     "klik": 0
+    },
+    {
+     "wysw": 0,
+     "klik": 0
+    }
+   ],
+   "suma_14dni": {
+    "wyswietlenia": 18,
+    "klikniecia": 0
+   },
+   "zapytania": [
+    {
+     "fraza": "simplefast.ai polska",
+     "wysw": 3,
+     "klik": 0,
+     "poz": 4
+    },
+    {
+     "fraza": "bot rekrutacyjny dla małej firmy oferta cena 2026",
+     "wysw": 2,
+     "klik": 0,
+     "poz": 6
+    },
+    {
+     "fraza": "daniel majchrzak bot odbiera telefon",
+     "wysw": 2,
+     "klik": 0,
+     "poz": 4
+    },
+    {
+     "fraza": "ile osiedli ma firma status do obsługi ai",
+     "wysw": 2,
+     "klik": 0,
+     "poz": 9
+    },
+    {
+     "fraza": "simplefast.ai agenci ai polskie mśp",
+     "wysw": 2,
+     "klik": 0,
+     "poz": 2
+    },
+    {
+     "fraza": "voicebot dla stomatologa ai recepcja cennik netto miesięcznie polska 2026",
+     "wysw": 2,
+     "klik": 0,
+     "poz": 4
+    },
+    {
+     "fraza": "praca po godzinach i odbiranie telefonu chat gpt",
+     "wysw": 2,
+     "klik": 0,
+     "poz": 5
+    },
+    {
+     "fraza": "mmedica voicebot cennik",
+     "wysw": 2,
+     "klik": 0,
+     "poz": 6
+    },
+    {
+     "fraza": "simplyfast ai",
+     "wysw": 2,
+     "klik": 2,
+     "poz": 2
+    },
+    {
+     "fraza": "jak nazywa sie system który odbiera telefon mówi formułkę i dzięki temu dodzwaniasz się do prawidłowej firmy",
+     "wysw": 2,
+     "klik": 0,
+     "poz": 7
+    }
+   ]
+  },
+  "ahrefs": {
+   "nasza_domena": "simplefast.ai",
+   "domeny": [
+    {
+     "domena": "delante.co",
+     "dr": 71
+    },
+    {
+     "domena": "innowise.com",
+     "dr": 71
+    },
+    {
+     "domena": "widoczni.com",
+     "dr": 65
+    },
+    {
+     "domena": "gagan.pl",
+     "dr": 56
+    },
+    {
+     "domena": "apifonica.com",
+     "dr": 54
+    },
+    {
+     "domena": "mits.pl",
+     "dr": 51
+    },
+    {
+     "domena": "wasko.pl",
+     "dr": 49
+    },
+    {
+     "domena": "codescriptum.pl",
+     "dr": 38
+    },
+    {
+     "domena": "sagiton.pl",
+     "dr": 34
+    },
+    {
+     "domena": "pawlicaweb.pl",
+     "dr": 29
+    },
+    {
+     "domena": "simplefast.ai",
+     "dr": 24
+    },
+    {
+     "domena": "devstock.pl",
+     "dr": 23
+    },
+    {
+     "domena": "lessmanual.ai",
+     "dr": 21
+    },
+    {
+     "domena": "falconworks.pl",
+     "dr": 21
+    },
+    {
+     "domena": "syntalith.ai",
+     "dr": 18
+    },
+    {
+     "domena": "malinski.ai",
+     "dr": 16
+    },
+    {
+     "domena": "biznesailab.pl",
+     "dr": 16
+    },
+    {
+     "domena": "chatbotassistant.pl",
+     "dr": 14
+    },
+    {
+     "domena": "xomedia.pl",
+     "dr": 5
+    },
+    {
+     "domena": "ninjatech.pl",
+     "dr": 0.3
+    }
+   ],
+   "nasz_dr": 24,
+   "slabsi_od_nas": [
+    "devstock.pl",
+    "lessmanual.ai",
+    "falconworks.pl",
+    "syntalith.ai",
+    "malinski.ai",
+    "biznesailab.pl",
+    "chatbotassistant.pl",
+    "xomedia.pl",
+    "ninjatech.pl"
+   ],
+   "mocniejsi": [
+    "delante.co",
+    "innowise.com",
+    "widoczni.com",
+    "gagan.pl",
+    "apifonica.com",
+    "mits.pl",
+    "wasko.pl",
+    "codescriptum.pl",
+    "sagiton.pl",
+    "pawlicaweb.pl"
+   ],
+   "wg_klastra": {
+    "chatboty": {
+     "slabsi": [
+      "malinski.ai (DR 16)",
+      "lessmanual.ai (DR 21)",
+      "falconworks.pl (DR 21)",
+      "biznesailab.pl (DR 16)"
+     ],
+     "mocniejsi": [
+      "mits.pl (DR 51)",
+      "pawlicaweb.pl (DR 29)"
+     ]
+    },
+    "voiceboty": {
+     "slabsi": [
+      "malinski.ai (DR 16)",
+      "syntalith.ai (DR 18)",
+      "xomedia.pl (DR 5)",
+      "chatbotassistant.pl (DR 14)"
+     ],
+     "mocniejsi": [
+      "apifonica.com (DR 54)"
+     ]
+    },
+    "automatyzacje": {
+     "slabsi": [
+      "lessmanual.ai (DR 21)"
+     ],
+     "mocniejsi": [
+      "gagan.pl (DR 56)",
+      "codescriptum.pl (DR 38)",
+      "sagiton.pl (DR 34)"
+     ]
+    },
+    "audyt": {
+     "slabsi": [
+      "ninjatech.pl (DR 0.3)"
+     ],
+     "mocniejsi": [
+      "gagan.pl (DR 56)",
+      "delante.co (DR 71)",
+      "widoczni.com (DR 65)"
+     ]
+    },
+    "wdrozenia": {
+     "slabsi": [
+      "devstock.pl (DR 23)"
+     ],
+     "mocniejsi": [
+      "mits.pl (DR 51)",
+      "wasko.pl (DR 49)",
+      "innowise.com (DR 71)"
+     ]
+    }
+   }
+  },
+  "strona": {
+   "podstron": 81,
+   "daty_lastmod": [
+    "2026-10-14",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-11-04",
+    "2026-06-16",
+    "2026-10-12",
+    "2026-11-03",
+    "2026-08-21",
+    "2026-09-22",
+    "2026-08-31",
+    "2026-09-06",
+    "2026-09-04",
+    "2026-09-01",
+    "2026-08-18"
+   ],
+   "boty_ai": {
+    "GPTBot": "wymieniony",
+    "OAI-SearchBot": "wymieniony",
+    "ChatGPT-User": "wymieniony",
+    "PerplexityBot": "wymieniony",
+    "ClaudeBot": "wymieniony",
+    "Google-Extended": "wymieniony",
+    "Bingbot": "wymieniony"
+   },
+   "za_dlugie_tytuly": [
+    {
+     "url": "/uslugi",
+     "dl": 65
+    },
+    {
+     "url": "/produkty",
+     "dl": 67
+    },
+    {
+     "url": "/poradniki",
+     "dl": 69
+    },
+    {
+     "url": "/materialy",
+     "dl": 66
+    },
+    {
+     "url": "/o-nas",
+     "dl": 64
+    },
+    {
+     "url": "/uslugi/agent-rekrutacyjny",
+     "dl": 63
+    },
+    {
+     "url": "/uslugi/optymalizacja/audyt-widocznosci-w-ai",
+     "dl": 70
+    },
+    {
+     "url": "/uslugi/optymalizacja/chatgpt",
+     "dl": 69
+    },
+    {
+     "url": "/uslugi/optymalizacja/dostep-botow-ai",
+     "dl": 71
+    },
+    {
+     "url": "/uslugi/optymalizacja/google-ai-overviews",
+     "dl": 67
+    },
+    {
+     "url": "/uslugi/optymalizacja/perplexity",
+     "dl": 68
+    },
+    {
+     "url": "/uslugi/optymalizacja/monitoring-cytowan-w-ai",
+     "dl": 73
+    },
+    {
+     "url": "/uslugi/optymalizacja/dla-firm-uslugowych",
+     "dl": 70
+    },
+    {
+     "url": "/uslugi/optymalizacja/llms-txt",
+     "dl": 72
+    },
+    {
+     "url": "/uslugi/chatboty/cennik",
+     "dl": 67
+    },
+    {
+     "url": "/uslugi/chatboty/obsluga-klienta",
+     "dl": 69
+    },
+    {
+     "url": "/uslugi/chatboty/baza-wiedzy",
+     "dl": 76
+    },
+    {
+     "url": "/uslugi/chatboty/sklep-internetowy",
+     "dl": 74
+    },
+    {
+     "url": "/uslugi/chatboty/generowanie-leadow",
+     "dl": 70
+    },
+    {
+     "url": "/uslugi/chatboty/whatsapp-messenger",
+     "dl": 73
+    },
+    {
+     "url": "/uslugi/chatboty/asystent-wewnetrzny",
+     "dl": 69
+    },
+    {
+     "url": "/uslugi/chatboty/hotele-pensjonaty",
+     "dl": 71
+    },
+    {
+     "url": "/uslugi/voiceboty/cennik",
+     "dl": 68
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-przychodni",
+     "dl": 70
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-stomatologa",
+     "dl": 72
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-salonu-samochodowego",
+     "dl": 73
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-kancelarii",
+     "dl": 71
+    },
+    {
+     "url": "/uslugi/voiceboty/rodo-ai-act",
+     "dl": 66
+    },
+    {
+     "url": "/realizacje/strona-cytowana-przez-chatgpt",
+     "dl": 61
+    },
+    {
+     "url": "/realizacje/top10-google-i-widocznosc-w-gpt",
+     "dl": 61
+    },
+    {
+     "url": "/realizacje/z-niewidocznej-strony-do-top3-google",
+     "dl": 66
+    },
+    {
+     "url": "/realizacje/auto-podsumowania-spotkan",
+     "dl": 63
+    },
+    {
+     "url": "/realizacje/automatyczne-raporty",
+     "dl": 61
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-automatyzacja-ai-w-firmie",
+     "dl": 74
+    },
+    {
+     "url": "/poradniki/ai-w-biurze-rachunkowym-jakie-procesy-zautomatyzowac",
+     "dl": 69
+    },
+    {
+     "url": "/materialy/50-promptow-ai-dla-wlasciciela-firmy",
+     "dl": 69
+    },
+    {
+     "url": "/materialy/jak-pisac-prompty-ktore-dzialaja",
+     "dl": 65
+    },
+    {
+     "url": "/materialy/prompty-branzowe-kancelaria-ecommerce-budowlanka",
+     "dl": 62
+    },
+    {
+     "url": "/materialy/checklista-20-procesow-do-automatyzacji-ai",
+     "dl": 68
+    }
+   ],
+   "za_dlugie_opisy": [],
+   "cienka_tresc": [],
+   "podstrony": [
+    {
+     "url": "/",
+     "tytul": "Chatboty, voiceboty i automatyzacje AI dla firm | SimpleFast",
+     "tytul_dl": 60,
+     "opis_dl": 147,
+     "h1": "Chatboty, voiceboty i automatyzacje AI",
+     "schema": [
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Service",
+      "Country",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 4957
+    },
+    {
+     "url": "/uslugi",
+     "tytul": "Usługi AI dla firm: automatyzacje, agenci, strony · SimpleFast.ai",
+     "tytul_dl": 65,
+     "opis_dl": 143,
+     "h1": "Usługi AI dla firm",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "ItemList",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2092
+    },
+    {
+     "url": "/uslugi/architekci-wartosci-ai",
+     "tytul": "Architekci Wartości AI: płacisz za efekt · SimpleFast.ai",
+     "tytul_dl": 56,
+     "opis_dl": 129,
+     "h1": "Płacisz za przyniesioną wartość, nie za godziny.",
+     "schema": [
+      "Service",
+      "Country",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2716
+    },
+    {
+     "url": "/narzedzia",
+     "tytul": "Darmowe narzędzia AI dla firm · SimpleFast.ai",
+     "tytul_dl": 45,
+     "opis_dl": 137,
+     "h1": "Darmowe narzędzia AI",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "ItemList",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3257
+    },
+    {
+     "url": "/produkty",
+     "tytul": "Produkty: co zbudowaliśmy i co możesz mieć u siebie · SimpleFast.ai",
+     "tytul_dl": 67,
+     "opis_dl": 137,
+     "h1": "Co zbudowaliśmy i co z tego możesz mieć u siebie",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "ItemList",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3329
+    },
+    {
+     "url": "/wiedza",
+     "tytul": "Wiedza o AI dla firm: poradniki i newsy · SimpleFast.ai",
+     "tytul_dl": 55,
+     "opis_dl": 154,
+     "h1": "Centrum Wiedzy AI dla firm",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "ItemList",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1959
+    },
+    {
+     "url": "/poradniki",
+     "tytul": "Poradniki AI dla firm: ile kosztuje, co automatyzować · SimpleFast.ai",
+     "tytul_dl": 69,
+     "opis_dl": 152,
+     "h1": "Poradniki AI dla firm",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "ItemList",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1941
+    },
+    {
+     "url": "/materialy",
+     "tytul": "Darmowe materiały AI dla firm: prompty, checklisty · SimpleFast.ai",
+     "tytul_dl": 66,
+     "opis_dl": 131,
+     "h1": "Materiały do pobrania: prompty, checklisty i arkusze AI dla firm",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "ItemList",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1719
+    },
+    {
+     "url": "/realizacje",
+     "tytul": "Realizacje: wdrożenia AI dla firm · SimpleFast.ai",
+     "tytul_dl": 49,
+     "opis_dl": 147,
+     "h1": "Realizacje",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "ItemList",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2467
+    },
+    {
+     "url": "/blog",
+     "tytul": "Blog o AI dla firm: poradniki bez żargonu · SimpleFast.ai",
+     "tytul_dl": 57,
+     "opis_dl": 157,
+     "h1": "Blog o AI dla firm",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "ItemList",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1935
+    },
+    {
+     "url": "/o-nas",
+     "tytul": "O nas: dwóch founderów, którzy budują AI Agentów · SimpleFast.ai",
+     "tytul_dl": 64,
+     "opis_dl": 154,
+     "h1": "Kto stoi za SimpleFast.ai?",
+     "schema": [
+      "AboutPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1599
+    },
+    {
+     "url": "/kontakt",
+     "tytul": "Kontakt: umów bezpłatną diagnozę AI · SimpleFast.ai",
+     "tytul_dl": 51,
+     "opis_dl": 133,
+     "h1": "Zacznijmy od bezpłatnej diagnozy",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1816
+    },
+    {
+     "url": "/polityka-prywatnosci",
+     "tytul": "Polityka prywatności · SimpleFast.ai",
+     "tytul_dl": 36,
+     "opis_dl": 134,
+     "h1": "Polityka prywatności",
+     "schema": [
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1521
+    },
+    {
+     "url": "/uslugi/chatboty",
+     "tytul": "Chatbot AI dla firm: wdrożenie i cena 2026 · SimpleFast.ai",
+     "tytul_dl": 58,
+     "opis_dl": 149,
+     "h1": "Chatbot AI dla firm, który odpowiada klientom 24/7",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2939
+    },
+    {
+     "url": "/uslugi/voiceboty",
+     "tytul": "Voicebot od 2500 zł netto: bot telefoniczny · SimpleFast.ai",
+     "tytul_dl": 59,
+     "opis_dl": 156,
+     "h1": "Voicebot dla firmy, który odbiera telefon za Ciebie",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2851
+    },
+    {
+     "url": "/uslugi/agenci-ai",
+     "tytul": "Agenci AI dla firm, czyli cyfrowi pracownicy · SimpleFast.ai",
+     "tytul_dl": 60,
+     "opis_dl": 154,
+     "h1": "Agenci AI dla firm na czacie, w telefonie i w procesach",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3691
+    },
+    {
+     "url": "/uslugi/agent-rekrutacyjny",
+     "tytul": "Agent rekrutacyjny AI: automatyzacja rekrutacji · SimpleFast.ai",
+     "tytul_dl": 63,
+     "opis_dl": 155,
+     "h1": "Agent AI do rekrutacji i pierwszego kontaktu",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2562
+    },
+    {
+     "url": "/uslugi/automatyzacje",
+     "tytul": "Automatyzacja procesów AI od 1990 zł netto · SimpleFast.ai",
+     "tytul_dl": 58,
+     "opis_dl": 157,
+     "h1": "Automatyzacja procesów w firmie z AI",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3700
+    },
+    {
+     "url": "/uslugi/dokumenty-faktury",
+     "tytul": "Automatyczny odczyt faktur: OCR z AI i KSeF · SimpleFast.ai",
+     "tytul_dl": 59,
+     "opis_dl": 159,
+     "h1": "Automatyzacja dokumentów i faktur (OCR, KSeF)",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2926
+    },
+    {
+     "url": "/uslugi/leady-b2b",
+     "tytul": "Leady branżowe B2B: 1000 rekordów od 169 zł · SimpleFast.ai",
+     "tytul_dl": 59,
+     "opis_dl": 140,
+     "h1": "Leady branżowe B2B: gotowa baza firm",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2652
+    },
+    {
+     "url": "/uslugi/opieka-ai",
+     "tytul": "Opieka AI: utrzymanie automatyzacji · SimpleFast.ai",
+     "tytul_dl": 51,
+     "opis_dl": 146,
+     "h1": "Opieka AI: utrzymanie i rozwój automatyzacji",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2889
+    },
+    {
+     "url": "/uslugi/wdrozenie-ai",
+     "tytul": "Wdrożenie AI w firmie: etapy, ceny, terminy · SimpleFast.ai",
+     "tytul_dl": 59,
+     "opis_dl": 152,
+     "h1": "Wdrożenie AI w firmie: etapy, ceny i terminy",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3721
+    },
+    {
+     "url": "/uslugi/audyt-ai",
+     "tytul": "Audyt AI dla firm: cena 1490 zł netto, 5 dni · SimpleFast.ai",
+     "tytul_dl": 60,
+     "opis_dl": 144,
+     "h1": "Audyt AI firmy: mapa oszczędności czasu",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2833
+    },
+    {
+     "url": "/uslugi/rozwiazania",
+     "tytul": "Aplikacje i wtyczki AI na zamówienie · SimpleFast.ai",
+     "tytul_dl": 52,
+     "opis_dl": 150,
+     "h1": "Indywidualne rozwiązania AI: aplikacje i wtyczki na zamówienie",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2787
+    },
+    {
+     "url": "/uslugi/asystent-prezesa",
+     "tytul": "Prywatny asystent AI dla prezesa: 4999 zł · SimpleFast.ai",
+     "tytul_dl": 57,
+     "opis_dl": 149,
+     "h1": "Prywatny asystent AI dla prezesa",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2842
+    },
+    {
+     "url": "/uslugi/strony-www",
+     "tytul": "Tworzenie stron WWW pod Google i AI · SimpleFast.ai",
+     "tytul_dl": 51,
+     "opis_dl": 153,
+     "h1": "Tworzenie stron WWW widocznych w Google i w AI",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2821
+    },
+    {
+     "url": "/uslugi/optymalizacja",
+     "tytul": "Pozycjonowanie pod AI: cytowanie w ChatGPT · SimpleFast.ai",
+     "tytul_dl": 58,
+     "opis_dl": 154,
+     "h1": "Pozycjonowanie pod AI: bądź cytowany w ChatGPT i Perplexity",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2780
+    },
+    {
+     "url": "/uslugi/voiceboty/windykacja",
+     "tytul": "Voicebot do windykacji: odbiera telefon 24/7 · SimpleFast.ai",
+     "tytul_dl": 60,
+     "opis_dl": 157,
+     "h1": "Voicebot do windykacji, który odbiera telefon 24/7",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2359
+    },
+    {
+     "url": "/uslugi/voiceboty/potwierdzanie-wizyt",
+     "tytul": "Voicebot do potwierdzania wizyt: umawia 24/7 · SimpleFast.ai",
+     "tytul_dl": 60,
+     "opis_dl": 155,
+     "h1": "Voicebot do potwierdzania wizyt 24/7",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2709
+    },
+    {
+     "url": "/uslugi/voiceboty/odbieranie-telefonow",
+     "tytul": "Bot telefoniczny: odbiera połączenia 24/7 · SimpleFast.ai",
+     "tytul_dl": 57,
+     "opis_dl": 151,
+     "h1": "Bot telefoniczny, który odbiera telefon 24/7",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2969
+    },
+    {
+     "url": "/uslugi/optymalizacja/audyt-widocznosci-w-ai",
+     "tytul": "Audyt widoczności w AI: 1490 zł netto, 5 dni roboczych · SimpleFast.ai",
+     "tytul_dl": 70,
+     "opis_dl": 156,
+     "h1": "Audyt widoczności w AI: sprawdzamy, czy ChatGPT poleca Twoją firmę",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2973
+    },
+    {
+     "url": "/uslugi/optymalizacja/chatgpt",
+     "tytul": "Pozycjonowanie w ChatGPT: treść, encja firmy i GPTBot · SimpleFast.ai",
+     "tytul_dl": 69,
+     "opis_dl": 154,
+     "h1": "Jak sprawić, żeby ChatGPT polecał Twoją firmę",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3352
+    },
+    {
+     "url": "/uslugi/optymalizacja/dostep-botow-ai",
+     "tytul": "GPTBot i ClaudeBot w robots.txt: wpuszczać czy blokować · SimpleFast.ai",
+     "tytul_dl": 71,
+     "opis_dl": 150,
+     "h1": "GPTBot, ClaudeBot, PerplexityBot: czy Twoja strona ich wpuszcza?",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2663
+    },
+    {
+     "url": "/uslugi/optymalizacja/google-ai-overviews",
+     "tytul": "Jak trafić do Google AI Overviews: od 1490 zł netto · SimpleFast.ai",
+     "tytul_dl": 67,
+     "opis_dl": 159,
+     "h1": "Jak trafić do odpowiedzi AI w Google (AI Overviews)",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2843
+    },
+    {
+     "url": "/uslugi/optymalizacja/perplexity",
+     "tytul": "Widoczność w Perplexity: jak być źródłem, a nie tłem · SimpleFast.ai",
+     "tytul_dl": 68,
+     "opis_dl": 152,
+     "h1": "Widoczność w Perplexity: jak być źródłem, a nie tłem",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3080
+    },
+    {
+     "url": "/uslugi/optymalizacja/monitoring-cytowan-w-ai",
+     "tytul": "Monitoring cytowań w AI: seria pomiarów, nie zrzut ekranu · SimpleFast.ai",
+     "tytul_dl": 73,
+     "opis_dl": 142,
+     "h1": "Monitoring cytowań w AI: powtarzalny pomiar, czy modele Cię polecają",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3070
+    },
+    {
+     "url": "/uslugi/optymalizacja/dla-firm-uslugowych",
+     "tytul": "Widoczność w AI dla firm usługowych: warsztat, klinika · SimpleFast.ai",
+     "tytul_dl": 70,
+     "opis_dl": 155,
+     "h1": "Widoczność w AI dla firm usługowych: warsztat, klinika, gabinet, kancelaria",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3193
+    },
+    {
+     "url": "/uslugi/optymalizacja/llms-txt",
+     "tytul": "llms.txt: czy to w ogóle działa i co robić zamiast niego · SimpleFast.ai",
+     "tytul_dl": 72,
+     "opis_dl": 151,
+     "h1": "llms.txt: co to jest i czy naprawdę coś daje",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3201
+    },
+    {
+     "url": "/uslugi/chatboty/cennik",
+     "tytul": "Ile kosztuje chatbot AI dla firmy? Od 1790 zł netto · SimpleFast.ai",
+     "tytul_dl": 67,
+     "opis_dl": 154,
+     "h1": "Ile kosztuje chatbot AI dla firmy? Cennik 2026",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2761
+    },
+    {
+     "url": "/uslugi/chatboty/obsluga-klienta",
+     "tytul": "Chatbot do obsługi klienta: od 1790 zł netto, 1-2 dni · SimpleFast.ai",
+     "tytul_dl": 69,
+     "opis_dl": 159,
+     "h1": "Chatbot do obsługi klienta, który odpowiada o 22:00",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3243
+    },
+    {
+     "url": "/uslugi/chatboty/baza-wiedzy",
+     "tytul": "Chatbot z bazą wiedzy firmy (RAG): odpowiada z Twoich plików · SimpleFast.ai",
+     "tytul_dl": 76,
+     "opis_dl": 159,
+     "h1": "Chatbot na Twoich dokumentach: firmowa baza wiedzy (RAG)",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3011
+    },
+    {
+     "url": "/uslugi/chatboty/sklep-internetowy",
+     "tytul": "Chatbot dla sklepu internetowego: status zamówień i zwroty · SimpleFast.ai",
+     "tytul_dl": 74,
+     "opis_dl": 153,
+     "h1": "Chatbot AI dla sklepu internetowego",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3355
+    },
+    {
+     "url": "/uslugi/chatboty/generowanie-leadow",
+     "tytul": "Chatbot do zbierania leadów: od 1790 zł netto, 1-2 dni · SimpleFast.ai",
+     "tytul_dl": 70,
+     "opis_dl": 153,
+     "h1": "Chatbot, który zbiera i kwalifikuje leady",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3395
+    },
+    {
+     "url": "/uslugi/chatboty/whatsapp-messenger",
+     "tytul": "Chatbot na WhatsApp i Messengera: pięć kanałów, jeden bot · SimpleFast.ai",
+     "tytul_dl": 73,
+     "opis_dl": 158,
+     "h1": "Chatbot na WhatsApp i Messengerze",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3053
+    },
+    {
+     "url": "/uslugi/chatboty/asystent-wewnetrzny",
+     "tytul": "Asystent AI dla pracowników firmy: chatbot wewnętrzny · SimpleFast.ai",
+     "tytul_dl": 69,
+     "opis_dl": 150,
+     "h1": "Asystent AI dla pracowników: procedury bez pytania kolegi",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3049
+    },
+    {
+     "url": "/uslugi/chatboty/hotele-pensjonaty",
+     "tytul": "Chatbot dla hotelu i pensjonatu: od 1790 zł netto, 24/7 · SimpleFast.ai",
+     "tytul_dl": 71,
+     "opis_dl": 153,
+     "h1": "Chatbot dla hotelu i pensjonatu",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3349
+    },
+    {
+     "url": "/uslugi/voiceboty/cennik",
+     "tytul": "Ile kosztuje voicebot? Cennik 2026, od 2500 zł netto · SimpleFast.ai",
+     "tytul_dl": 68,
+     "opis_dl": 150,
+     "h1": "Ile kosztuje voicebot w Polsce w 2026 roku",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2891
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-przychodni",
+     "tytul": "Voicebot dla przychodni: rejestracja telefoniczna 24/7 · SimpleFast.ai",
+     "tytul_dl": 70,
+     "opis_dl": 156,
+     "h1": "Voicebot dla przychodni, który zawsze odbiera telefon",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2747
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-stomatologa",
+     "tytul": "Voicebot dla dentysty: telefon gabinetu od 2500 zł netto · SimpleFast.ai",
+     "tytul_dl": 72,
+     "opis_dl": 155,
+     "h1": "Voicebot dla gabinetu stomatologicznego",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2438
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-salonu-samochodowego",
+     "tytul": "Voicebot dla salonu samochodowego: 24/7, od 2500 zł netto · SimpleFast.ai",
+     "tytul_dl": 73,
+     "opis_dl": 147,
+     "h1": "Voicebot dla salonu i serwisu samochodowego",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2912
+    },
+    {
+     "url": "/uslugi/voiceboty/dla-kancelarii",
+     "tytul": "Voicebot dla kancelarii prawnej: od 2500 zł netto, 24/7 · SimpleFast.ai",
+     "tytul_dl": 71,
+     "opis_dl": 150,
+     "h1": "Voicebot dla kancelarii prawnej",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2736
+    },
+    {
+     "url": "/uslugi/voiceboty/rodo-ai-act",
+     "tytul": "Voicebot a RODO i AI Act: dane w Unii Europejskiej · SimpleFast.ai",
+     "tytul_dl": 66,
+     "opis_dl": 158,
+     "h1": "Voicebot a RODO i AI Act: co musi być spełnione",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2612
+    },
+    {
+     "url": "/uslugi/chatboty/wdrozenie",
+     "tytul": "Wdrożenie chatbota AI: etapy, czas i cena · SimpleFast.ai",
+     "tytul_dl": 57,
+     "opis_dl": 143,
+     "h1": "Wdrożenie chatbota AI krok po kroku: od materiałów do odbioru",
+     "schema": [
+      "Service",
+      "Country",
+      "WebPage",
+      "Offer",
+      "PriceSpecification",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "BreadcrumbList",
+      "ListItem",
+      "Organization",
+      "Person",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2452
+    },
+    {
+     "url": "/realizacje/strona-cytowana-przez-chatgpt",
+     "tytul": "Strona cytowana przez ChatGPT po 3 tygodniach · SimpleFast.ai",
+     "tytul_dl": 61,
+     "opis_dl": 147,
+     "h1": "Strona cytowana przez ChatGPT po trzech tygodniach",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1495
+    },
+    {
+     "url": "/realizacje/top10-google-i-widocznosc-w-gpt",
+     "tytul": "Pierwsza dziesiątka Google i widoczność w GPT · SimpleFast.ai",
+     "tytul_dl": 61,
+     "opis_dl": 153,
+     "h1": "Strona w pierwszej dziesiątce Google i widoczna w GPT",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1483
+    },
+    {
+     "url": "/realizacje/z-niewidocznej-strony-do-top3-google",
+     "tytul": "Z niewidocznej strony do pierwszej trójki w Google · SimpleFast.ai",
+     "tytul_dl": 66,
+     "opis_dl": 144,
+     "h1": "Z niewidocznej strony do pierwszej trójki w Google",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1559
+    },
+    {
+     "url": "/realizacje/auto-email-bok",
+     "tytul": "Auto-email dla biura obsługi klienta · SimpleFast.ai",
+     "tytul_dl": 52,
+     "opis_dl": 159,
+     "h1": "Auto-email dla biura obsługi klienta",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1465
+    },
+    {
+     "url": "/realizacje/lead-generator",
+     "tytul": "Błyskawiczny generator leadów · SimpleFast.ai",
+     "tytul_dl": 45,
+     "opis_dl": 152,
+     "h1": "Błyskawiczny generator leadów",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1422
+    },
+    {
+     "url": "/realizacje/auto-podsumowania-spotkan",
+     "tytul": "Auto-podsumowania spotkań na Meet, Zoom i Teams · SimpleFast.ai",
+     "tytul_dl": 63,
+     "opis_dl": 150,
+     "h1": "Auto-podsumowania spotkań na Meet, Zoom i Teams",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1477
+    },
+    {
+     "url": "/realizacje/automat-tresci-social",
+     "tytul": "Automat treści na social media · SimpleFast.ai",
+     "tytul_dl": 46,
+     "opis_dl": 145,
+     "h1": "Automat treści na social media",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1449
+    },
+    {
+     "url": "/realizacje/automatyczne-raporty",
+     "tytul": "Automatyczne raporty zamiast ręcznych arkuszy · SimpleFast.ai",
+     "tytul_dl": 61,
+     "opis_dl": 147,
+     "h1": "Automatyczne raporty zamiast ręcznych arkuszy",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1464
+    },
+    {
+     "url": "/realizacje/chatbot-edukacyjny-kursy",
+     "tytul": "Chatbot edukacyjny do kursów online · SimpleFast.ai",
+     "tytul_dl": 51,
+     "opis_dl": 150,
+     "h1": "Chatbot edukacyjny do kursów online",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1442
+    },
+    {
+     "url": "/realizacje/agenci-ai-24-7",
+     "tytul": "Firmowi Agenci AI 24/7 na stronie · SimpleFast.ai",
+     "tytul_dl": 49,
+     "opis_dl": 154,
+     "h1": "Firmowi Agenci AI 24/7",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1451
+    },
+    {
+     "url": "/realizacje/transkrypcja-rozmow",
+     "tytul": "Aplikacja do transkrypcji i analizy rozmów · SimpleFast.ai",
+     "tytul_dl": 58,
+     "opis_dl": 147,
+     "h1": "Przechwytywanie i analiza rozmów",
+     "schema": [
+      "CreativeWork",
+      "WebPage",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Person",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1422
+    },
+    {
+     "url": "/blog/ile-kosztuje-wdrozenie-ai-w-malej-firmie-2026",
+     "tytul": "Ile kosztuje wdrożenie AI w firmie w 2026? · SimpleFast.ai",
+     "tytul_dl": 58,
+     "opis_dl": 154,
+     "h1": "Ile kosztuje wdrożenie AI w małej firmie w 2026?",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2267
+    },
+    {
+     "url": "/blog/chatbot-czy-ai-agent-roznice",
+     "tytul": "Chatbot czy agent AI: różnice i co wybrać · SimpleFast.ai",
+     "tytul_dl": 57,
+     "opis_dl": 152,
+     "h1": "Chatbot czy agent AI: czym się różnią i co wybrać dla firmy",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2307
+    },
+    {
+     "url": "/blog/jak-voicebot-odbiera-telefony",
+     "tytul": "Jak voicebot odbiera telefony, gdy pracujesz · SimpleFast.ai",
+     "tytul_dl": 60,
+     "opis_dl": 147,
+     "h1": "Jak voicebot odbiera telefony, gdy pracujesz, i czy klienci to akceptują",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2281
+    },
+    {
+     "url": "/blog/ai-act-a-twoja-firma-2026",
+     "tytul": "AI Act a Twoja firma: co wiedzieć (2026) · SimpleFast.ai",
+     "tytul_dl": 56,
+     "opis_dl": 145,
+     "h1": "AI Act a Twoja firma: co musisz wiedzieć przed wdrożeniem (2026)",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2330
+    },
+    {
+     "url": "/blog/automatyzacja-procesow-ai-od-czego-zaczac",
+     "tytul": "Automatyzacja procesów w firmie: jak zacząć · SimpleFast.ai",
+     "tytul_dl": 59,
+     "opis_dl": 150,
+     "h1": "Automatyzacja procesów w firmie: co to jest i od czego zacząć",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2963
+    },
+    {
+     "url": "/poradniki/co-to-jest-chatbot",
+     "tytul": "Co to jest chatbot AI i jak działa w firmie? · SimpleFast.ai",
+     "tytul_dl": 60,
+     "opis_dl": 159,
+     "h1": "Co to jest chatbot AI i jak działa w firmie",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2103
+    },
+    {
+     "url": "/poradniki/co-to-jest-voicebot",
+     "tytul": "Co to jest voicebot i jak działa w firmie? · SimpleFast.ai",
+     "tytul_dl": 58,
+     "opis_dl": 143,
+     "h1": "Co to jest voicebot i jak działa w firmie",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2329
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-automatyzacja-ai-w-firmie",
+     "tytul": "Ile kosztuje automatyzacja AI? Widełki 2026: 3000-10000 zł · SimpleFast.ai",
+     "tytul_dl": 74,
+     "opis_dl": 154,
+     "h1": "Ile kosztuje automatyzacja AI w firmie? Widełki 2026: od 3000 do 10000 zł",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3005
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-chatbot-dla-firmy-2026",
+     "tytul": "Ile kosztuje chatbot AI w 2026? Ceny rynkowe · SimpleFast.ai",
+     "tytul_dl": 60,
+     "opis_dl": 142,
+     "h1": "Ile kosztuje chatbot AI w 2026? Abonament, wdrożenie i ukryte koszty",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3527
+    },
+    {
+     "url": "/poradniki/ai-w-biurze-rachunkowym-jakie-procesy-zautomatyzowac",
+     "tytul": "AI w biurze rachunkowym: 12 procesów do automatyzacji · SimpleFast.ai",
+     "tytul_dl": 69,
+     "opis_dl": 147,
+     "h1": "AI w biurze rachunkowym: które procesy zautomatyzować najpierw (lista 12)",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 1993
+    },
+    {
+     "url": "/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy",
+     "tytul": "Ile kosztuje agent AI dla firmy? Od 2500 zł · SimpleFast.ai",
+     "tytul_dl": 59,
+     "opis_dl": 146,
+     "h1": "Ile kosztuje agent AI dla firmy? Cennik wdrożenia 2026",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 3112
+    },
+    {
+     "url": "/materialy/50-promptow-ai-dla-wlasciciela-firmy",
+     "tytul": "50 promptów AI dla właściciela firmy (do skopiowania) · SimpleFast.ai",
+     "tytul_dl": 69,
+     "opis_dl": 154,
+     "h1": "50 promptów AI dla właściciela firmy, gotowe do skopiowania",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2871
+    },
+    {
+     "url": "/materialy/jak-pisac-prompty-ktore-dzialaja",
+     "tytul": "Jak pisać prompty, które działają (mini poradnik) · SimpleFast.ai",
+     "tytul_dl": 65,
+     "opis_dl": 152,
+     "h1": "Jak pisać prompty, które działają. Mini poradnik dla firm",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2052
+    },
+    {
+     "url": "/materialy/prompty-branzowe-kancelaria-ecommerce-budowlanka",
+     "tytul": "Prompty AI: kancelaria, e-commerce, budowlanka · SimpleFast.ai",
+     "tytul_dl": 62,
+     "opis_dl": 155,
+     "h1": "Prompty branżowe AI: kancelaria, e-commerce, budowlanka",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2126
+    },
+    {
+     "url": "/materialy/checklista-20-procesow-do-automatyzacji-ai",
+     "tytul": "Checklista: 20 procesów w firmie do automatyzacji AI · SimpleFast.ai",
+     "tytul_dl": 68,
+     "opis_dl": 155,
+     "h1": "Checklista: 20 procesów w firmie, które warto zautomatyzować z AI",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2228
+    },
+    {
+     "url": "/materialy/10-bledow-przy-wdrazaniu-ai-w-firmie",
+     "tytul": "10 błędów przy wdrażaniu AI w firmie · SimpleFast.ai",
+     "tytul_dl": 52,
+     "opis_dl": 150,
+     "h1": "10 błędów przy wdrażaniu AI w firmie, i jak ich uniknąć",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2288
+    },
+    {
+     "url": "/materialy/arkusz-policz-koszt-recznych-zadan",
+     "tytul": "Arkusz: ile kosztują Cię ręczne zadania · SimpleFast.ai",
+     "tytul_dl": 55,
+     "opis_dl": 154,
+     "h1": "Arkusz: policz, ile naprawdę kosztują Cię ręczne zadania",
+     "schema": [
+      "Article",
+      "WebPage",
+      "Person",
+      "BreadcrumbList",
+      "ListItem",
+      "FAQPage",
+      "Question",
+      "Answer",
+      "Organization",
+      "Country",
+      "PostalAddress",
+      "ContactPoint",
+      "WebSite"
+     ],
+     "slow": 2029
+    }
+   ]
+  }
+ }
+}

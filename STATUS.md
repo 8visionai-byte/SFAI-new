@@ -1,4 +1,33 @@
-# STATUS — AUDYT SEO PO SPADKU (2026-10-12), W TOKU
+# STATUS — AUDYT „DLACZEGO NIE ROŚNIEMY" (2026-11-23), W TOKU
+
+Zlecenie Pawła: pełny audyt na wszystkich narzędziach (Search Console, Ahrefs, Umami, Bing,
+Google Trends, Gmail z raportem Ahrefs), przyczyny stagnacji i plan wzrostu ruchu.
+Procedura: skill seo-przeglad + 2 agentów w tle. W tym przebiegu ZERO zmian w kodzie strony.
+
+| Etap | Stan | Dowód |
+|---|---|---|
+| F0 punkt cofnięcia | DONE | tag `seo-2026-11-23` = 28f006a, wypchnięty; drzewo kodu czyste (73 niezacommitowane pliki tylko w `.seo-przeglad/`) |
+| F1 migawka | DONE | `.seo-przeglad/migawki/2026-11-23.json` (81 stron, 81×200, 0 noindex, 0 błędów JSON-LD) |
+| F2 pomiar GSC/Bing/Ahrefs API | DONE | `.seo-przeglad/dane/2026-11-23.json`, `dane/indeksacja-2026-11-23.json`, `monitor/2026-11-23.md` |
+| F2 szereg tygodniowy GSC | DONE | nowe narzędzie `tools/gsc-tygodnie.js` (26 tygodni) |
+| F2 Umami (Chrome Pawła) | DONE | odczyt 30 i 90 dni: ruch, źródła, strony wejścia, zdarzenia |
+| F2 Ahrefs (Chrome Pawła) | DONE | profil linków: 298 domen, 284 SPAM, 14 prawdziwych |
+| F2 GSC panel (Chrome Pawła) | DONE | ręczne działania: brak; indeksowanie: 78 w indeksie, 34 poza (rozbite na przyczyny) |
+| F2 Google Trends (Chrome Pawła) | DONE | 3 porównania PL, 12 miesięcy |
+| F2 Gmail: Ahrefs Site Audit | DONE | raport 19.11: 88 adresów, Health 100, 0 błędów |
+| F3 porównanie z 12.10 | DONE | `porownaj-migawki.js 2026-10-12 2026-11-23`: +5 stron, -1 (/ai-radar), zero regresji technicznych |
+| F4B Google.pl, 18 fraz | DONE | agent: 41 zapytań, 0 CAPTCHA; `.seo-przeglad/konkurencja-2026-11-23/serp-google-pl.md` i `.json` |
+| F4B szybkość i pierwszy ekran | DONE | agent: 20 raportów Lighthouse, 67 zrzutów; `.seo-przeglad/naprawa-2026-11-23/wydajnosc-i-pierwszy-ekran.md`; 4 ustalenia sprawdzone przeze mnie w kodzie (CTA nagłówka ukryte <640 px, 0 zdarzeń Umami w Hero/Header/FinalneCTA, klik_cta_hero tylko w ServiceHero, 41 plików z `#diagnoza`) |
+| F5-6 raport i plan | DONE | `.seo-przeglad/raporty/2026-11-23.md` (z blokiem do sesji wdrożeniowej), linia w `historia.md`, wiersz w `punkty-cofniecia.md` |
+| Wdrożenie poprawek | NIERUSZONE, czeka na decyzje Pawła | lista w raporcie, sekcja 9; kod strony bez zmian |
+
+Otwarte decyzje Pawła: (1) czy kupował linki lub „podbicie DR"; (2) zgoda na H1 = tytuł na `/uslugi/dokumenty-faktury` i `/uslugi/voiceboty`;
+(3) zgoda na zdarzenia Umami i głębokość przewijania; (4) czy pisać poradniki 2/tydz. i od którego zacząć; (5) profile i opinie z pakietu z 14.10.
+Nie sprawdzone: ChatGPT/Perplexity/Gemini ręcznie; udział własnego ruchu w Umami; identyfikator wdrożenia Vercela.
+
+---
+
+# STATUS — AUDYT SEO PO SPADKU (2026-10-12), ZAMKNIĘTY (kontynuacja: sekcja wyżej)
 
 Zlecenie Pawła: audyt, przyczyna spadku kliknięć, konkurencja, cytowania w AI,
 wdrożenie poprawek. Procedura: skill seo-przeglad + workflow wieloagentowy.
