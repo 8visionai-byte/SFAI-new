@@ -51,10 +51,19 @@ export function FinalneCTA() {
         </p>
       </Reveal>
 
-      {/* Jeden primary CTA (pill) — kotwica na formularz poniżej. */}
+      {/* Jeden primary CTA (pill) — kotwica na formularz poniżej.
+          2026-11-23: pomiar kliknięcia w Umami (`data-umami-event`). Ta sama
+          nazwa zdarzenia co dolny przycisk stron usług (`klik_cta_dol`
+          w ServiceCTA), tu z właściwością `strona: home`. */}
       <Reveal delay={0.08}>
         <div className="mt-9 flex justify-center">
-          <MagneticButton variant="primary" size="lg" href="#diagnoza-formularz">
+          <MagneticButton
+            variant="primary"
+            size="lg"
+            href="#diagnoza-formularz"
+            data-umami-event="klik_cta_dol"
+            data-umami-event-strona="home"
+          >
             Umów bezpłatną diagnozę
           </MagneticButton>
         </div>

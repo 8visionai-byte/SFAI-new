@@ -122,8 +122,16 @@ export function HeaderClient({ dropdowns }: { dropdowns: NavDropdownData[] }) {
         <div className="ml-auto lg:ml-3">
           {/* CTA nagłówka = pigułka .inf-glow-cta (v5: zielona obwódka, litery
               cyjan -> hover białe świecące). Tekst 1:1, cel bez zmian
-              (HOME_CTA.href = trasa, więc next/link). */}
-          <Link href={HOME_CTA.href} className="inf-glow-cta hidden sm:inline-flex">
+              (HOME_CTA.href = trasa, więc next/link).
+              2026-11-23: pomiar kliknięcia w Umami (`data-umami-event`, wzorzec
+              z ServiceCTA). Właściwość `miejsce`: desktop tutaj, mobile
+              w menu mobilnym niżej. */}
+          <Link
+            href={HOME_CTA.href}
+            className="inf-glow-cta hidden sm:inline-flex"
+            data-umami-event="klik_cta_naglowek"
+            data-umami-event-miejsce="desktop"
+          >
             Umów diagnozę
           </Link>
         </div>
@@ -225,7 +233,15 @@ export function HeaderClient({ dropdowns }: { dropdowns: NavDropdownData[] }) {
             ))}
           </ul>
           <div className="px-gutter pb-2 pt-6">
-            <Button variant="primary" size="lg" href={HOME_CTA.href} onClick={() => setOpen(false)} className="w-full">
+            <Button
+              variant="primary"
+              size="lg"
+              href={HOME_CTA.href}
+              onClick={() => setOpen(false)}
+              className="w-full"
+              data-umami-event="klik_cta_naglowek"
+              data-umami-event-miejsce="mobile"
+            >
               Umów diagnozę
             </Button>
           </div>

@@ -104,10 +104,15 @@ const H1_KOLOR: Record<string, string> = {
      klientom 24/7" (raport SEO 2026-09-05, jedna odmiana frazy). Fragment
      = dokładna końcówka nowego h1 (dzielH1 to sprawdza). */
   chatboty: 'który odpowiada klientom 24/7',
-  voiceboty: 'który odbiera telefon za Ciebie',
+  /* 2026-11-23: h1 zmieniony na „Voicebot dla firm: bot telefoniczny, który
+     odbiera za Ciebie". Fragment = dokładna końcówka nowego h1, ten sam szew
+     co dotąd (od „który"), żeby kolorowy człon nie zniknął. */
+  voiceboty: 'który odbiera za Ciebie',
   'agent-rekrutacyjny': 'do rekrutacji i pierwszego kontaktu',
   automatyzacje: 'w firmie z AI',
-  'dokumenty-faktury': '(OCR, KSeF)',
+  /* 2026-11-23: h1 zmieniony na „Automatyczny odczyt faktur: OCR z AI i KSeF".
+     Fragment = część po dwukropku (dawniej nawias „(OCR, KSeF)"). */
+  'dokumenty-faktury': 'OCR z AI i KSeF',
   'opieka-ai': 'utrzymanie i rozwój automatyzacji',
   'audyt-ai': 'mapa oszczędności czasu',
   rozwiazania: 'aplikacje i wtyczki na zamówienie',
@@ -417,6 +422,14 @@ export function ServiceHero({
   const c = dekorUslugi(usluga.slug, rodzicGalezi).c;
   const h1 = dzielH1(usluga.slug, usluga.h1, rodzicGalezi);
   const kafle = kafleStatystyk(usluga, rodzicGalezi);
+  // 2026-11-23: przycisk hero prowadzi prosto do /kontakt zamiast do kotwicy
+  // #diagnoza. WYJĄTEK: dwie strony z TOP 4 w Google (/uslugi/chatboty
+  // i /uslugi/chatboty/wdrozenie) zostają bez zmian do pomiaru, żeby nie
+  // mieszać przyczyn, gdyby ich pozycje się ruszyły (raport SEO 2026-11-23).
+  const kluczStrony = rodzicGalezi ? `${rodzicGalezi}/${usluga.slug}` : usluga.slug;
+  const stronaChroniona = kluczStrony === 'chatboty' || kluczStrony === 'chatboty/wdrozenie';
+  const hrefHero =
+    usluga.cta.href === '#diagnoza' && !stronaChroniona ? '/kontakt' : usluga.cta.href;
 
   // Tag-pigułka: pudełko i pełny kolor niesie .inf-chip.inf-hero-tag
   // (globals, kontrakt partii A); --chip-c zostaje dla poświaty liter
@@ -500,15 +513,20 @@ export function ServiceHero({
           </ul>
         </Reveal>
 
-        {/* CTA pełnym kolorem przewodnim (tekst i cel bez zmian): kontrakt
+        {/* CTA pełnym kolorem przewodnim (tekst bez zmian): kontrakt
             .sf-magnetic .inf-glow-cta maluje solid z var(--accent), więc
-            podmieniamy token lokalnie na przycisku. */}
+            podmieniamy token lokalnie na przycisku.
+            2026-11-23 (decyzja właściciela): gdy dane usługi mówią `#diagnoza`,
+            przycisk hero prowadzi prosto do /kontakt, czyli tam, gdzie przycisk
+            na dole strony (ServiceCTA). Wcześniej skakał na dół do drugiego
+            przycisku, więc do formularza były dwa kliknięcia. Pliki danych
+            i kotwica id="diagnoza" zostają bez zmian. */}
         <Reveal eager delay={0.15}>
           <div className="mt-9 flex flex-col items-center gap-3">
             <MagneticButton
               variant="primary"
               size="lg"
-              href={usluga.cta.href}
+              href={hrefHero}
               data-umami-event="klik_cta_hero"
               className="inf-glow-cta"
               style={{ '--accent': c, '--accent-contrast': '#05050c' } as CSSProperties}

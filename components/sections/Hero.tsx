@@ -237,18 +237,39 @@ export function Hero() {
             ghost (teksty i kotwice bez zmian; diff treści = 0, więc oba zostają
             w tym samym rzędzie). Strzałki = dekoracje aria-hidden (.sf-arrow).
             v7: liczniki wyjechały na prawe skrzydło, więc CTA nie potrzebuje już
-            96px oddechu pod spodem — mt-9 → mt-7 (48px). */}
+            96px oddechu pod spodem — mt-9 → mt-7 (48px).
+            2026-11-23: pomiar kliknięć w Umami przez `data-umami-event`, ten sam
+            wzorzec co w ServiceHero i ServiceCTA. `klik_cta_hero` to ta sama
+            nazwa co na stronach usług, tu z właściwością `strona: home`.
+            Kotwice: `klik_kotwica_hero` z właściwością `cel` (problem / demo).
+            Wygląd i zachowanie przycisków bez zmian. */}
         <Reveal eager delay={0.14} className="lg:col-span-3">
           <div className="mt-7 flex flex-col items-center gap-3">
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <MagneticButton variant="primary" href={HOME_CTA.href} className="inf-glow-cta">
+              <MagneticButton
+                variant="primary"
+                href={HOME_CTA.href}
+                className="inf-glow-cta"
+                data-umami-event="klik_cta_hero"
+                data-umami-event-strona="home"
+              >
                 {HOME_CTA.label}{' '}
                 <span aria-hidden="true" className="sf-arrow">→</span>
               </MagneticButton>
-              <a href="#problem" className="inf-glow-cta inf-glow-cta-ghost">
+              <a
+                href="#problem"
+                className="inf-glow-cta inf-glow-cta-ghost"
+                data-umami-event="klik_kotwica_hero"
+                data-umami-event-cel="problem"
+              >
                 Zobacz, jak liczę oszczędność <span aria-hidden="true" className="sf-arrow">→</span>
               </a>
-              <a href="#demo" className="inf-glow-cta inf-glow-cta-ghost">
+              <a
+                href="#demo"
+                className="inf-glow-cta inf-glow-cta-ghost"
+                data-umami-event="klik_kotwica_hero"
+                data-umami-event-cel="demo"
+              >
                 Zobacz, jak rozmawia nasz Agent <span aria-hidden="true" className="sf-arrow">→</span>
               </a>
             </div>

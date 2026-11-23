@@ -194,7 +194,12 @@ import type { Usluga } from './types';
 export const voiceboty: Usluga = {
   slug: 'voiceboty',
   dataAktualizacji: '2026-11-03',
-  h1: 'Voicebot dla firmy, który odbiera telefon za Ciebie',
+  /* 2026-11-23 (decyzja właściciela): H1 z frazą „voicebot dla firm" i „bot
+     telefoniczny". Kolorowy człon w H1_KOLOR (components/uslugi/ServiceHero.tsx)
+     to teraz „który odbiera za Ciebie". Etykiety linków do tej strony w innych
+     plikach (`etykieta: 'Voicebot dla firmy, który odbiera telefon za Ciebie'`)
+     zostają. */
+  h1: 'Voicebot dla firm: bot telefoniczny, który odbiera za Ciebie',
 
   /* KAPSUŁA, 49 słów (kontrakt `Usluga.kapsula`: 40-60). Wersja sprzed
      2026-09-22 miała 91 słów, bo rozpisywała cały cennik zdanie po zdaniu.
@@ -209,8 +214,11 @@ export const voiceboty: Usluga = {
      „24/7" wypadło z tytułu, bo z sufiksem marki („ · SimpleFast.ai", 16 zn.)
      wersja z 24/7 miała 64 znaki, czyli powyżej progu obcięcia w SERP.
      Fraza pieniężna „bot telefoniczny" ZOSTAJE, a 24/7 stoi w opisie, H1,
-     kapsule, tabeli i FAQ tej strony. */
-  metaTitle: 'Voicebot od 2500 zł netto: bot telefoniczny',
+     kapsule, tabeli i FAQ tej strony.
+     2026-11-23 (decyzja właściciela): tytuł bez kwoty, z frazą „voicebot dla
+     firm". „24/7" wraca, bo ta wersja z sufiksem marki ma 56 znaków (próg 60).
+     Kwota 2500 zł netto zostaje w opisie, kapsule i tabeli. */
+  metaTitle: 'Voicebot dla firm: bot telefoniczny 24/7',
   metaDescription:
     'Voicebot dla firm: stworzenie od 2500 zł netto, utrzymanie 299 do 1500 zł netto miesięcznie albo 0 zł przy przekazaniu infrastruktury. Odbiera telefon 24/7.',
 

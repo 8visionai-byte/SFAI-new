@@ -11,6 +11,7 @@ import { FaviconPulse } from '@/components/effects/FaviconPulse';
 import { AuraDesync } from '@/components/effects/AuraDesync';
 import { MotionGate } from '@/components/motion/MotionGate';
 import { ZrodloWejscia } from '@/components/analytics/ZrodloWejscia';
+import { GlebokoscPrzewijania } from '@/components/analytics/GlebokoscPrzewijania';
 
 /**
  * Fonty self-host przez next/font/google (zero requestów do fonts.googleapis.com,
@@ -144,6 +145,11 @@ export default function RootLayout({
         {/* Strona wejścia i źródło, raz na sesję (sessionStorage, bez ciasteczek).
             Formularz diagnozy dosyła je z leadem do Make. Render: null. */}
         <ZrodloWejscia />
+
+        {/* Głębokość przewijania do Umami (2026-11-23): zdarzenie `przewinieto`
+            (25/50/75/100 %), każdy próg raz na odsłonę. Start po `load`, nasłuch
+            pasywny, odczyt raz na klatkę. Render: null. */}
+        <GlebokoscPrzewijania />
 
         {/* Umami (cookieless analytics, RODO bez banera) — renderuje się TYLKO gdy
             NEXT_PUBLIC_UMAMI_WEBSITE_ID ustawione w Vercelu. defer + koniec body:

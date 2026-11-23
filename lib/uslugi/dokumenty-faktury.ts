@@ -23,9 +23,13 @@ export const dokumentyFaktury: Usluga = {
      „automatyczne odczyty faktur ocr" 19, „odczyt faktur ai" 13) weszły do
      metaTitle, metaDescription i pierwszych słów kapsuły; FAQ o cenie podaje
      kwotę wdrożenia z ramaCeny tej strony; link do rodzica /uslugi/automatyzacje.
-     H1 BEZ ZMIAN (H1_KOLOR w ServiceHero trzyma końcówkę „(OCR, KSeF)"). */
+     H1 BEZ ZMIAN (H1_KOLOR w ServiceHero trzyma końcówkę „(OCR, KSeF)").
+     2026-11-23 (decyzja właściciela): H1 zrównany z metaTitle. Kolorowy człon
+     w H1_KOLOR (components/uslugi/ServiceHero.tsx) to teraz „OCR z AI i KSeF",
+     czyli część po dwukropku. Etykiety linków do tej strony w innych plikach
+     (`etykieta: 'Automatyzacja dokumentów i faktur (OCR, KSeF)'`) zostają. */
   dataAktualizacji: '2026-10-14',
-  h1: 'Automatyzacja dokumentów i faktur (OCR, KSeF)',
+  h1: 'Automatyczny odczyt faktur: OCR z AI i KSeF',
 
   /* 2026-10-14: zmienione tylko pierwsze słowa („Automatyzacja faktur to"
      -> „Automatyczny odczyt faktur to") i czasownik „odczytuje" -> „czyta",
