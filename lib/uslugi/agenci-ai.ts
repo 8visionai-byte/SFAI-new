@@ -545,6 +545,13 @@ export const agenciAi: Usluga = {
         href: '/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy',
         opis: 'Od czego zależy koszt agenta, jak policzyć zwrot i po czym poznać, że wdrożenie się spina.',
       },
+      /* 2026-12-02: nowy poradnik o czasie wdrożenia (zasada B2 z raportu 23.11).
+         Tylko link, treść strony bez zmian. */
+      {
+        etykieta: 'Ile czasu trwa wdrożenie agenta AI w firmie?',
+        href: '/poradniki/ile-trwa-wdrozenie-ai',
+        opis: 'Czasy budowy każdego rodzaju agenta i to, od kiedy liczy się termin.',
+      },
       {
         etykieta: 'Chatbot czy agent AI: czym się różnią i co wybrać dla firmy',
         href: '/blog/chatbot-czy-ai-agent-roznice',

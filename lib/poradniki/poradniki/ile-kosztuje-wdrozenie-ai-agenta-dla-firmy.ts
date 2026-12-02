@@ -537,6 +537,13 @@ export const ileKosztujeWdrozenieAiAgenta: Poradnik = {
       href: '/poradniki/ile-kosztuje-automatyzacja-ai-w-firmie',
       opis: 'Realne widełki wdrożeń automatyzacji i to, od czego zależy cena.',
     },
+    /* 2026-12-01: bliźniak tego poradnika o CZASIE wdrożenia (sam link,
+       treść i dataAktualizacji bez zmian). */
+    {
+      etykieta: 'Ile czasu trwa wdrożenie agenta AI w firmie?',
+      href: '/poradniki/ile-trwa-wdrozenie-ai',
+      opis: 'Czasy budowy każdego rodzaju agenta i to, od kiedy liczy się termin.',
+    },
   ],
 
   /* v22 (PLAN-v22 §3 P1 #5): dowód pod treścią, grupa „Zobacz to na wdrożeniu".

@@ -444,6 +444,21 @@ export const audytAi: Usluga = {
         opis: 'Wpisujesz godziny tracone na powtarzalnej robocie, a kalkulator pokazuje kwotę roczną do odzyskania.',
       },
     ],
+    /* 2026-12-02: nowe poradniki podlinkowane ze strony usługi (zasada B2
+       z raportu 23.11). Tylko linki, treść strony bez zmian. Etykiety = tytuły
+       poradników (lib/poradniki/poradniki/*.ts, pole tytul). */
+    poradniki: [
+      {
+        etykieta: 'Audyt AI w firmie: co to jest, co obejmuje i ile kosztuje?',
+        href: '/poradniki/audyt-ai-co-to-jest',
+        opis: 'Co sprawdza audyt, jak przebiega i kiedy zamiast niego wystarczy rozmowa albo jeden proces na próbę.',
+      },
+      {
+        etykieta: 'Jak wdrożyć AI w firmie krok po kroku?',
+        href: '/poradniki/jak-wdrozyc-ai-w-firmie',
+        opis: 'Siedem kroków od wyboru procesu po testy i odbiór.',
+      },
+    ],
     /* SEO 2026-10-14 (zwiad, klaster wdrozenie-ai, linkiWewnetrzne): co dzieje
        się po audycie i druga usługa o tej samej nazwie. Etykiety = H1 celów
        (wdrozenie-ai.ts h1; agenci-ai wg zlecenia, początek h1 z agenci-ai.ts;

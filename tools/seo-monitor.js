@@ -76,6 +76,9 @@ const OBSERWOWANE = [
   { obszar: 'voiceboty', strona: '/poradniki/co-to-jest-voicebot', fraza: 'voicebot' },
   { obszar: 'agenci AI', strona: '/uslugi/agenci-ai', fraza: 'agenci ai dla firm' },
   { obszar: 'agenci AI', strona: '/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy', fraza: 'ile kosztuje' },
+  { obszar: 'agenci AI', strona: '/poradniki/ile-trwa-wdrozenie-ai', fraza: 'ile czasu' },
+  { obszar: 'wdrozenie AI', strona: '/poradniki/jak-wdrozyc-ai-w-firmie', fraza: 'wdrożenie ai w firmie' },
+  { obszar: 'audyt AI', strona: '/poradniki/audyt-ai-co-to-jest', fraza: 'audyt ai' },
   { obszar: 'automatyzacje', strona: '/uslugi/automatyzacje', fraza: 'automatyzacja procesów ai' },
   { obszar: 'automatyzacje', strona: '/uslugi/dokumenty-faktury', fraza: null },
   { obszar: 'wdrozenie AI', strona: '/uslugi/wdrozenie-ai', fraza: null },
@@ -89,6 +92,7 @@ const OBSERWOWANE = [
 
 const DO_INDEKSU = [
   '/uslugi/agenci-ai', '/uslugi/wdrozenie-ai', '/uslugi/chatboty/wdrozenie', '/poradniki/co-to-jest-voicebot', '/poradniki/co-to-jest-chatbot', '/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy',
+  '/poradniki/ile-trwa-wdrozenie-ai', '/poradniki/jak-wdrozyc-ai-w-firmie', '/poradniki/audyt-ai-co-to-jest',
   '/uslugi/automatyzacje', '/uslugi/audyt-ai', '/uslugi/chatboty', '/uslugi/voiceboty/cennik',
 ];
 

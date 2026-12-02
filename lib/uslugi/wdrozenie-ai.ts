@@ -606,7 +606,20 @@ export const wdrozenieAi: Usluga = {
         opis: 'Wpisujesz godziny tracone na powtarzalnej robocie, a kalkulator pokazuje kwotę roczną do odzyskania.',
       },
     ],
+    /* 2026-12-02: dwa nowe poradniki podlinkowane ze strony usługi (zasada B2
+       z raportu 23.11). Tylko linki, treść strony bez zmian. Etykiety = tytuły
+       poradników (lib/poradniki/poradniki/*.ts, pole tytul). */
     poradniki: [
+      {
+        etykieta: 'Jak wdrożyć AI w firmie krok po kroku?',
+        href: '/poradniki/jak-wdrozyc-ai-w-firmie',
+        opis: 'Siedem kroków od wyboru procesu po testy i odbiór, z listą sytuacji, w których AI się nie opłaca.',
+      },
+      {
+        etykieta: 'Ile czasu trwa wdrożenie agenta AI w firmie?',
+        href: '/poradniki/ile-trwa-wdrozenie-ai',
+        opis: 'Czasy budowy każdego rodzaju agenta i to, od kiedy liczy się termin.',
+      },
       {
         etykieta: 'Ile kosztuje wdrożenie AI w małej firmie w 2026?',
         href: '/blog/ile-kosztuje-wdrozenie-ai-w-malej-firmie-2026',

@@ -27,6 +27,15 @@ import { ileKosztujeAutomatyzacjaAiWFirmie } from './poradniki/ile-kosztuje-auto
 import { coToJestVoicebot } from './poradniki/co-to-jest-voicebot';
 /* 2026-11-04 (analiza konkurencji 03.11): bliźniak poradnika o voicebocie. */
 import { coToJestChatbot } from './poradniki/co-to-jest-chatbot';
+/* 2026-12-01 (pomiar tygodniowy, plan poradników z raportu 23.11, temat nr 2):
+   pytania „ile czasu trwa wdrożenie agenta AI" miały ok. 175 wyświetleń
+   i 0 kliknięć, rozłożone na dwie strony usług bez własnej odpowiedzi. */
+import { ileTrwaWdrozenieAi } from './poradniki/ile-trwa-wdrozenie-ai';
+/* 2026-12-02 (strony, które spadają w GSC tydzień po tygodniu): przy frazach
+   „wdrożenie ai w firmie" i „audyt ai" szczyt Google.pl zajmują poradniki,
+   a my mieliśmy tam tylko strony ofert. Dwa poradniki jako drugi typ strony. */
+import { jakWdrozycAiWFirmie } from './poradniki/jak-wdrozyc-ai-w-firmie';
+import { audytAiCoToJest } from './poradniki/audyt-ai-co-to-jest';
 
 export type {
   Poradnik,
@@ -47,6 +56,9 @@ const PORADNIKI_RAW: readonly Poradnik[] = [
   ileKosztujeAutomatyzacjaAiWFirmie,
   coToJestVoicebot,
   coToJestChatbot,
+  ileTrwaWdrozenieAi,
+  jakWdrozycAiWFirmie,
+  audytAiCoToJest,
 ];
 
 /**
