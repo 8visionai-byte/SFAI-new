@@ -28,8 +28,10 @@ export const automatyzacje: Usluga = {
      wpis blogowy, kanibalizacja), kapsuła z ceną i narzędziami, FAQ o koszcie,
      własności i agencie AI, tabela trzech poziomów, przykłady według działów,
      sekcja o zespole i o sposobie pracy, minPrice 1990 (offers w JSON-LD),
-     powiązane usługi i wpis. H1 BEZ ZMIAN (etykieta linków w innych plikach). */
-  dataAktualizacji: '2026-11-03',
+     powiązane usługi i wpis. H1 BEZ ZMIAN (etykieta linków w innych plikach).
+     2026-12-02: data bumpnięta z '2026-11-03' razem ze zmianą tytułu (niżej),
+     żeby mapa witryny podała Google nowy lastmod. */
+  dataAktualizacji: '2026-12-02',
   h1: 'Automatyzacja procesów w firmie z AI',
 
   /* 2026-10-14: kapsuła zaczyna się frazą „automatyzacja procesów AI dla firm"
@@ -42,8 +44,17 @@ export const automatyzacje: Usluga = {
 
   /* 2026-10-14: z sufiksem marki z layoutu (" · SimpleFast.ai", 16 zn.) całość
      ma 58 znaków. Wersja z „dla firm" i ceną miałaby 61, więc „dla firm" idzie
-     do opisu i kapsuły, a w tytule zostaje fraza główna i cena netto. */
-  metaTitle: 'Automatyzacja procesów AI od 1990 zł netto',
+     do opisu i kapsuły, a w tytule zostaje fraza główna i cena netto.
+     2026-12-02 (HIPOTEZA zaakceptowana przez Pawła): tytuł z dosłowną frazą
+     „Automatyzacja AI" zamiast „Automatyzacja procesów AI". GSC 4.11-1.12:
+     „automatyzacja ai" 104 wyśw., poz. 19,1 (było 17,6), największa fraza tej
+     strony; w Google.pl 15 z 15 stron z czołówki ma frazę w tytule, my nie.
+     Słowo „procesów" ZOSTAJE w H1, opisie meta i kapsule („automatyzacja
+     procesów ai" 32 wyśw., poz. 10,6), dlatego zmienia się tylko to pole.
+     Długość z sufiksem marki: 42 + 16 = 58 znaków. Poprzedni tytuł:
+     „Automatyzacja procesów AI od 1990 zł netto". Ocena najwcześniej 30.12;
+     cofnięcie: tag seo-2026-12-02b. */
+  metaTitle: 'Automatyzacja AI dla firm od 1990 zł netto',
   metaDescription:
     'Automatyzacja procesów AI dla firm na Make.com i n8n. Pierwszy proces w dni: AI Start 1990 zł netto, pełne wdrożenie 3000-10000 zł netto. Bezpłatna diagnoza.',
 
