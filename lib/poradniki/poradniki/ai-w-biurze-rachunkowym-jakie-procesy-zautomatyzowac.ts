@@ -210,6 +210,13 @@ export const aiWBiurzeRachunkowym: Poradnik = {
       href: '/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy',
       opis: 'Widełki 2026 dla agenta AI, od czego zależy cena i jak policzyć zwrot.',
     },
+    /* 2026-12-08: nowy poradnik o fakturach, najbliższy temat dla biura
+       rachunkowego. Sam link, treść i dataAktualizacji bez zmian. */
+    {
+      etykieta: 'OCR faktur a KSeF: czy OCR jest jeszcze potrzebny?',
+      href: '/poradniki/ocr-faktur-a-ksef',
+      opis: 'Które dokumenty przychodzą przez KSeF, a które nadal trzeba odczytać.',
+    },
   ],
 
   /* v22 (PLAN-v22 §1.5): grupa „Zobacz to na wdrożeniu". Dwa wdrożenia, które

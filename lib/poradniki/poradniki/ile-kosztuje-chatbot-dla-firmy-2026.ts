@@ -475,6 +475,12 @@ export const ileKosztujeChatbotDlaFirmy: Poradnik = {
       href: '/poradniki/co-to-jest-chatbot',
       opis: 'Jak działa krok po kroku, czym różni się chatbot regułowy od chatbota AI i kiedy się nie opłaca.',
     },
+    {
+      /* 2026-12-08: nowy poradnik porównawczy (czat czy telefon). */
+      etykieta: 'Voicebot czy chatbot? Różnice, koszty i co wybrać',
+      href: '/poradniki/voicebot-czy-chatbot',
+      opis: 'Kiedy wystarczy czat, kiedy potrzebny jest telefon i w jakiej kolejności je wdrażać.',
+    },
   ],
 
   /* v22 (PLAN-v22 §1.5): grupa „Zobacz to na wdrożeniu". Dwa wdrożenia

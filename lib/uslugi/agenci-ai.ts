@@ -552,6 +552,13 @@ export const agenciAi: Usluga = {
         href: '/poradniki/ile-trwa-wdrozenie-ai',
         opis: 'Czasy budowy każdego rodzaju agenta i to, od kiedy liczy się termin.',
       },
+      /* 2026-12-08: nowy poradnik o budowie agenta (zasada B2 z raportu 23.11).
+         Tylko link, treść strony bez zmian. */
+      {
+        etykieta: 'Jak stworzyć agenta AI w firmie? 6 kroków',
+        href: '/poradniki/jak-stworzyc-agenta-ai',
+        opis: 'Z czego składa się agent, trzy drogi budowy i sześć kroków od jednego zadania do odbioru.',
+      },
       {
         etykieta: 'Chatbot czy agent AI: czym się różnią i co wybrać dla firmy',
         href: '/blog/chatbot-czy-ai-agent-roznice',

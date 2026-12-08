@@ -79,6 +79,12 @@ const OBSERWOWANE = [
   { obszar: 'agenci AI', strona: '/poradniki/ile-trwa-wdrozenie-ai', fraza: 'ile czasu' },
   { obszar: 'wdrozenie AI', strona: '/poradniki/jak-wdrozyc-ai-w-firmie', fraza: 'wdrożenie ai w firmie' },
   { obszar: 'audyt AI', strona: '/poradniki/audyt-ai-co-to-jest', fraza: 'audyt ai' },
+  // 2026-12-08: partia 5 poradnikow (plan B1 z raportu 23.11).
+  { obszar: 'agenci AI', strona: '/poradniki/jak-stworzyc-agenta-ai', fraza: 'agenta ai' },
+  { obszar: 'automatyzacje', strona: '/poradniki/jak-wybrac-agencje-ai', fraza: 'agenc' },
+  { obszar: 'voiceboty', strona: '/poradniki/voicebot-czy-chatbot', fraza: 'voicebot' },
+  { obszar: 'automatyzacje', strona: '/poradniki/n8n-czy-make', fraza: 'n8n' },
+  { obszar: 'automatyzacje', strona: '/poradniki/ocr-faktur-a-ksef', fraza: 'ksef' },
   { obszar: 'automatyzacje', strona: '/uslugi/automatyzacje', fraza: 'automatyzacja procesów ai' },
   { obszar: 'automatyzacje', strona: '/uslugi/dokumenty-faktury', fraza: null },
   { obszar: 'wdrozenie AI', strona: '/uslugi/wdrozenie-ai', fraza: null },
@@ -93,6 +99,8 @@ const OBSERWOWANE = [
 const DO_INDEKSU = [
   '/uslugi/agenci-ai', '/uslugi/wdrozenie-ai', '/uslugi/chatboty/wdrozenie', '/poradniki/co-to-jest-voicebot', '/poradniki/co-to-jest-chatbot', '/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy',
   '/poradniki/ile-trwa-wdrozenie-ai', '/poradniki/jak-wdrozyc-ai-w-firmie', '/poradniki/audyt-ai-co-to-jest',
+  '/poradniki/jak-stworzyc-agenta-ai', '/poradniki/jak-wybrac-agencje-ai', '/poradniki/voicebot-czy-chatbot',
+  '/poradniki/n8n-czy-make', '/poradniki/ocr-faktur-a-ksef', '/materialy/50-promptow-ai-dla-wlasciciela-firmy',
   '/uslugi/automatyzacje', '/uslugi/audyt-ai', '/uslugi/chatboty', '/uslugi/voiceboty/cennik',
 ];
 

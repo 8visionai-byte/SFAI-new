@@ -36,6 +36,14 @@ import { ileTrwaWdrozenieAi } from './poradniki/ile-trwa-wdrozenie-ai';
    a my mieliśmy tam tylko strony ofert. Dwa poradniki jako drugi typ strony. */
 import { jakWdrozycAiWFirmie } from './poradniki/jak-wdrozyc-ai-w-firmie';
 import { audytAiCoToJest } from './poradniki/audyt-ai-co-to-jest';
+/* 2026-12-08 (pomiar tygodniowy, partia pod frazy z progu pierwszej strony,
+   plan poradników z raportu 23.11, punkt B1): pięć tematów, przy których
+   szczyt Google.pl zajmują poradniki, a my nie mieliśmy własnej strony. */
+import { jakStworzycAgentaAi } from './poradniki/jak-stworzyc-agenta-ai';
+import { jakWybracAgencjeAi } from './poradniki/jak-wybrac-agencje-ai';
+import { voicebotCzyChatbot } from './poradniki/voicebot-czy-chatbot';
+import { n8nCzyMake } from './poradniki/n8n-czy-make';
+import { ocrFakturAKsef } from './poradniki/ocr-faktur-a-ksef';
 
 export type {
   Poradnik,
@@ -59,6 +67,11 @@ const PORADNIKI_RAW: readonly Poradnik[] = [
   ileTrwaWdrozenieAi,
   jakWdrozycAiWFirmie,
   audytAiCoToJest,
+  jakStworzycAgentaAi,
+  jakWybracAgencjeAi,
+  voicebotCzyChatbot,
+  n8nCzyMake,
+  ocrFakturAKsef,
 ];
 
 /**

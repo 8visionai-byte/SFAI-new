@@ -243,6 +243,13 @@ export const jakVoicebotOdbieraTelefony: Post = {
       href: '/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy',
       opis: 'Widełki 2026 dla agenta AI, od czego zależy cena i jak policzyć zwrot.',
     },
+    /* 2026-12-08: nowy poradnik porównawczy. Sam link, treść i
+       dataAktualizacji bez zmian. Etykieta = jego `tytul`. */
+    {
+      etykieta: 'Voicebot czy chatbot? Różnice, koszty i co wybrać',
+      href: '/poradniki/voicebot-czy-chatbot',
+      opis: 'Kiedy wystarczy czat, kiedy potrzebny jest telefon i w jakiej kolejności je wdrażać.',
+    },
   ],
 
   powiazaneRealizacje: [

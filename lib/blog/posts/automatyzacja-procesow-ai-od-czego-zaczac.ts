@@ -435,6 +435,18 @@ export const automatyzacjaProcesowAi: Post = {
       href: '/blog/chatbot-czy-ai-agent-roznice',
       opis: 'Chatbot odpowiada na pytania, agent AI wykonuje całe zadania. Jak wybrać i od czego zacząć.',
     },
+    /* 2026-12-08: dwa nowe poradniki dla kogoś, kto zaczyna automatyzację
+       (narzędzie i wykonawca). Same linki, treść i dataAktualizacji bez zmian. */
+    {
+      etykieta: 'n8n czy Make? Co wybrać do automatyzacji w firmie',
+      href: '/poradniki/n8n-czy-make',
+      opis: 'Czym różnią się oba narzędzia, jak liczą koszty i kiedy które wybrać.',
+    },
+    {
+      etykieta: 'Jak wybrać agencję AI? 10 pytań, ceny i czerwone flagi',
+      href: '/poradniki/jak-wybrac-agencje-ai',
+      opis: 'O co zapytać przed podpisaniem umowy i po czym poznać sygnały ostrzegawcze.',
+    },
   ],
 
   powiazaneRealizacje: [

@@ -271,6 +271,13 @@ export const ileKosztujeWdrozenieAi: Post = {
       href: '/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy',
       opis: 'Widełki 2026 dla agenta AI, od czego zależy cena i jak policzyć zwrot.',
     },
+    /* 2026-12-08: nowy poradnik o wyborze wykonawcy. Sam link, treść i
+       dataAktualizacji bez zmian. Etykieta = jego `tytul`. */
+    {
+      etykieta: 'Jak wybrać agencję AI? 10 pytań, ceny i czerwone flagi',
+      href: '/poradniki/jak-wybrac-agencje-ai',
+      opis: 'O co zapytać przed podpisaniem umowy i po czym poznać sygnały ostrzegawcze.',
+    },
   ],
 
   /* Oba wdrożenia są w tym wpisie opisane z nazwy (Instytut Kryptografii,

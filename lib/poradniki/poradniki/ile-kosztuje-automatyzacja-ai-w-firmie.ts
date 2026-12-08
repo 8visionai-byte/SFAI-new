@@ -411,6 +411,18 @@ export const ileKosztujeAutomatyzacjaAiWFirmie: Poradnik = {
       href: '/blog/ile-kosztuje-wdrozenie-ai-w-malej-firmie-2026',
       opis: 'Co wpływa na cenę chatbota, voicebota i automatyzacji i jak policzyć zwrot z AI w swojej firmie.',
     },
+    /* 2026-12-08: dwa nowe poradniki z tej samej gałęzi (narzędzie i faktury).
+       Same linki, treść i dataAktualizacji bez zmian. Etykiety = ich `tytul`. */
+    {
+      etykieta: 'n8n czy Make? Co wybrać do automatyzacji w firmie',
+      href: '/poradniki/n8n-czy-make',
+      opis: 'Czym różnią się oba narzędzia, jak liczą koszty i kiedy które wybrać.',
+    },
+    {
+      etykieta: 'OCR faktur a KSeF: czy OCR jest jeszcze potrzebny?',
+      href: '/poradniki/ocr-faktur-a-ksef',
+      opis: 'Które dokumenty przychodzą przez KSeF, a które nadal trzeba odczytać.',
+    },
   ],
 
   /* v22 (PLAN-v22 §1.5): grupa „Zobacz to na wdrożeniu". To DOKŁADNIE te
