@@ -43,7 +43,7 @@ export const coToJestChatbot: Poradnik = {
     'Co to jest chatbot AI, jak działa krok po kroku, czym różni się chatbot regułowy od chatbota AI i od ChatGPT, do czego firmy go używają i kiedy się nie opłaca.',
 
   data: '2026-11-04',
-  dataAktualizacji: '2026-11-04',
+  dataAktualizacji: '2026-12-08',
   kategoria: 'Automatyzacja',
   tagi: ['chatbot', 'co to jest chatbot', 'chatbot AI', 'chatbot regułowy'],
 
@@ -250,6 +250,13 @@ export const coToJestChatbot: Poradnik = {
       etykieta: 'Ile kosztuje chatbot AI w 2026? Abonament, wdrożenie i ukryte koszty',
       href: '/poradniki/ile-kosztuje-chatbot-dla-firmy-2026',
       opis: 'Abonament czy wdrożenie, ceny rynkowe i koszty, o które warto zapytać przed decyzją.',
+    },
+    {
+      /* 2026-12-08: trzeci poradnik w bloku, czyli następny krok po chatbocie
+         (agent AI). Etykieta i opis jak w pozostałych poradnikach cenowych. */
+      etykieta: 'Ile kosztuje agent AI dla firmy',
+      href: '/poradniki/ile-kosztuje-wdrozenie-ai-agenta-dla-firmy',
+      opis: 'Widełki 2026 dla agenta AI, od czego zależy cena i jak policzyć zwrot.',
     },
   ],
 };

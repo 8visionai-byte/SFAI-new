@@ -30,7 +30,7 @@ export const chatbotCzyAiAgent: Post = {
     'Chatbot czy agent AI dla firmy? Czym dokładnie się różnią, co każdy z nich robi i czego nie, oraz jak wybrać i zacząć od mniejszego, odwracalnego kroku.',
 
   data: '2026-06-15',
-  dataAktualizacji: '2026-10-14',
+  dataAktualizacji: '2026-12-08',
   kategoria: 'Chatboty i Agenci',
   tagi: ['chatbot', 'agent AI', 'różnice chatbot agent', 'co wybrać dla firmy'],
 
@@ -254,6 +254,13 @@ export const chatbotCzyAiAgent: Post = {
       etykieta: 'Ile kosztuje chatbot AI w 2026',
       href: '/poradniki/ile-kosztuje-chatbot-dla-firmy-2026',
       opis: 'Chatbot prosty 1790 zł netto i 1-2 dni robocze, pełne widełki i koszty utrzymania.',
+    },
+    {
+      /* 2026-12-08: poradnik o tym, czym jest chatbot, wypadł z indeksu Google
+         (stan: zeskanowana, niezindeksowana). Prowadziły do niego 3 strony. */
+      etykieta: 'Co to jest chatbot AI i jak działa w firmie',
+      href: '/poradniki/co-to-jest-chatbot',
+      opis: 'Jak działa krok po kroku, czym różni się chatbot regułowy od chatbota AI i kiedy się nie opłaca.',
     },
   ],
 

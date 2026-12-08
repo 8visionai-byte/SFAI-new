@@ -290,6 +290,12 @@ export type LinkKrzyzowy = {
   href: string;
   /** Krótki opis (1 zdanie), po co tam klikać. */
   opis: string;
+  /**
+   * 2026-12-08: własny napis przycisku kafla. Opcjonalny, więc każdy istniejący
+   * link renderuje się jak dotąd (napis grupy z LinkiKrzyzowe). Potrzebny, gdy
+   * w grupie poradników stoi link do materiału, bo napis grupy mówi o poradniku.
+   */
+  cta?: string;
 };
 
 /** Pytanie + odpowiedź FAQ wpisu. `odpowiedz` trafia 1:1 na stronę (i może wejść do FAQPage). */

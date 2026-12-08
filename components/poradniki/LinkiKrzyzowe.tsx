@@ -232,7 +232,9 @@ function LinkKafel({ link, cta }: { link: LinkKrzyzowy; cta: string }) {
       </h4>
       <p className="mt-2 text-body-sm text-fg-muted">{link.opis}</p>
       <span className="mt-4 inline-flex items-center gap-1 text-caption font-semibold text-accent">
-        {cta}
+        {/* 2026-12-08: link może nieść własny napis (pole `cta` w rejestrze),
+            np. materiał w grupie poradników. Brak pola = napis grupy jak dotąd. */}
+        {link.cta ?? cta}
         <svg
           width="16"
           height="16"

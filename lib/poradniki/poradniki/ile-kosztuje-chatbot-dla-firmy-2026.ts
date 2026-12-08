@@ -57,7 +57,7 @@ export const ileKosztujeChatbotDlaFirmy: Poradnik = {
     'Ile kosztuje chatbot AI w 2026? Cenniki agencji w Polsce: 1990-45000 zł. Abonament czy wdrożenie, ukryte koszty i nasz próg: od 1790 zł netto.',
 
   data: '2026-06-15',
-  dataAktualizacji: '2026-11-03',
+  dataAktualizacji: '2026-12-08',
   kategoria: 'Koszty i wycena',
   tagi: ['ile kosztuje chatbot', 'cena chatbota 2026', 'chatbot dla firmy koszt', 'chatbot na stronę'],
 
@@ -467,6 +467,13 @@ export const ileKosztujeChatbotDlaFirmy: Poradnik = {
       etykieta: 'Ile kosztuje automatyzacja AI w firmie',
       href: '/poradniki/ile-kosztuje-automatyzacja-ai-w-firmie',
       opis: 'Realne widełki wdrożeń automatyzacji i to, od czego zależy cena.',
+    },
+    {
+      /* 2026-12-08: poradnik o tym, czym jest chatbot, wypadł z indeksu Google
+         (stan: zeskanowana, niezindeksowana). Prowadziły do niego 3 strony. */
+      etykieta: 'Co to jest chatbot AI i jak działa w firmie',
+      href: '/poradniki/co-to-jest-chatbot',
+      opis: 'Jak działa krok po kroku, czym różni się chatbot regułowy od chatbota AI i kiedy się nie opłaca.',
     },
   ],
 

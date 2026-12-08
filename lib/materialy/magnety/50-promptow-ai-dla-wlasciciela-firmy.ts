@@ -23,7 +23,7 @@ export const promptyDlaWlasciciela: Material = {
   metaDescription:
     '50 gotowych promptów AI dla właściciela firmy: sprzedaż, marketing, obsługa klienta i finanse. Kopiujesz, podmieniasz dane, wklejasz do ChatGPT. Za darmo.',
   data: '2026-06-16',
-  dataAktualizacji: '2026-08-18',
+  dataAktualizacji: '2026-12-08',
   queries: [
     'prompty AI dla firm',
     'gotowe prompty AI dla właściciela firmy',
@@ -242,6 +242,14 @@ export const promptyDlaWlasciciela: Material = {
       href: '/poradniki/ile-kosztuje-automatyzacja-ai-w-firmie',
       opis:
         'Widełki cenowe, od czego zależy koszt i jak policzyć zwrot.',
+    },
+    {
+      /* 2026-12-08: link do siostrzanego materiału o pisaniu promptów. Dotąd
+         trzy materiały o promptach nie linkowały się nawzajem. */
+      etykieta: 'Jak pisać prompty, które działają. Mini poradnik dla firm',
+      href: '/materialy/jak-pisac-prompty-ktore-dzialaja',
+      opis:
+        '6 zasad z przykładami przed i po, które zamieniają ogólne polecenie w precyzyjny prompt.',
     },
   ],
   /* v22: te materialy odsylaja do narzedzi golym tekstem w zdaniu

@@ -24,7 +24,7 @@ export const promptyBranzowe: Material = {
   metaDescription:
     'Gotowe prompty AI dla trzech branż: kancelaria, e-commerce i budowlanka. Pismo, opis produktu, kosztorys. Kopiujesz, podmieniasz dane, wklejasz do ChatGPT.',
   data: '2026-06-16',
-  dataAktualizacji: '2026-08-18',
+  dataAktualizacji: '2026-12-08',
   queries: [
     'prompty dla kancelarii',
     'prompty AI dla e-commerce',
@@ -164,6 +164,15 @@ export const promptyBranzowe: Material = {
       href: '/poradniki/ai-w-biurze-rachunkowym-jakie-procesy-zautomatyzowac',
       opis:
         'Lista 12 procesów w usługowej firmie i kolejność, w jakiej warto je brać.',
+    },
+    {
+      /* 2026-12-08: materiał z 50 promptami nie jest w indeksie Google (stan:
+         zeskanowana, niezindeksowana), prowadziły do niego 2 strony. */
+      etykieta: '50 promptów AI dla właściciela firmy, gotowe do skopiowania',
+      href: '/materialy/50-promptow-ai-dla-wlasciciela-firmy',
+      opis:
+        'Gotowe polecenia na sprzedaż, marketing, obsługę klienta, treści, zarządzanie i finanse.',
+      cta: 'Otwórz materiał',
     },
   ],
   /* v22: te materialy odsylaja do narzedzi golym tekstem w zdaniu

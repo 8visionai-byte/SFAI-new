@@ -21,7 +21,7 @@ export const jakPisacPrompty: Material = {
   metaDescription:
     'Jak pisać dobre prompty: 6 zasad z przykładami przed i po. Zamień ogólne polecenie w prompt, który daje powtarzalny wynik. Prompt engineering po polsku.',
   data: '2026-06-16',
-  dataAktualizacji: '2026-08-18',
+  dataAktualizacji: '2026-12-08',
   queries: [
     'jak pisać prompty',
     'jak pisać dobre prompty',
@@ -232,6 +232,15 @@ export const jakPisacPrompty: Material = {
       href: '/poradniki/ile-kosztuje-chatbot-dla-firmy-2026',
       opis:
         'Od czego zaczynają się ceny chatbotów i co je podnosi.',
+    },
+    {
+      /* 2026-12-08: materiał z 50 promptami nie jest w indeksie Google (stan:
+         zeskanowana, niezindeksowana), prowadziły do niego 2 strony. */
+      etykieta: '50 promptów AI dla właściciela firmy, gotowe do skopiowania',
+      href: '/materialy/50-promptow-ai-dla-wlasciciela-firmy',
+      opis:
+        'Gotowe polecenia na sprzedaż, marketing, obsługę klienta, treści, zarządzanie i finanse.',
+      cta: 'Otwórz materiał',
     },
   ],
   /* v22: te materialy odsylaja do narzedzi golym tekstem w zdaniu
